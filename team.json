@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T01:22:15",
-  "readAtLabel": "14 ديسمبر 2026 — 1:22 ص",
+  "readAt": "2026-12-14T01:37:32",
+  "readAtLabel": "14 ديسمبر 2026 — 1:37 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -39,9 +39,9 @@
       "task": "You are the Shorts producer for the YouTube channel وثيقة صفر, a standing role in Z Media",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "1:07 ص",
-      "lastActivityFull": "2026-12-14 01:07",
-      "ageMinutes": 14
+      "lastActivity": "1:30 ص",
+      "lastActivityFull": "2026-12-14 01:30",
+      "ageMinutes": 6
     },
     {
       "id": "gkjgsqs6",
@@ -53,9 +53,9 @@
       "task": "You are the graphic designer for the user's animal reels — the Egyptians Kennels content",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "1:22 ص",
-      "lastActivityFull": "2026-12-14 01:22",
-      "ageMinutes": 0
+      "lastActivity": "1:28 ص",
+      "lastActivityFull": "2026-12-14 01:28",
+      "ageMinutes": 9
     },
     {
       "id": "seniordir",
@@ -67,9 +67,9 @@
       "task": "You are a senior reels director, brought in because the existing designer's work was rejected by the owner",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "1:20 ص",
-      "lastActivityFull": "2026-12-14 01:20",
-      "ageMinutes": 1
+      "lastActivity": "1:37 ص",
+      "lastActivityFull": "2026-12-14 01:37",
+      "ageMinutes": 0
     },
     {
       "id": "reelprod",
@@ -83,7 +83,7 @@
       "status": "مستني قرار",
       "lastActivity": "12:43 ص",
       "lastActivityFull": "2026-12-14 00:43",
-      "ageMinutes": 38
+      "ageMinutes": 53
     },
     {
       "id": "zooreel",
@@ -97,7 +97,7 @@
       "status": "شغال دلوقتي",
       "lastActivity": "1:21 ص",
       "lastActivityFull": "2026-12-14 01:21",
-      "ageMinutes": 0
+      "ageMinutes": 16
     },
     {
       "id": "cd",
@@ -109,9 +109,9 @@
       "task": "You are the creative director for the user's brands",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "12:57 ص",
-      "lastActivityFull": "2026-12-14 00:57",
-      "ageMinutes": 24
+      "lastActivity": "1:37 ص",
+      "lastActivityFull": "2026-12-14 01:37",
+      "ageMinutes": 0
     },
     {
       "id": "tiktok",
@@ -125,7 +125,7 @@
       "status": "واقف",
       "lastActivity": "12:46 ص",
       "lastActivityFull": "2026-12-14 00:46",
-      "ageMinutes": 36
+      "ageMinutes": 51
     },
     {
       "id": "three_d",
@@ -139,7 +139,7 @@
       "status": "واقف",
       "lastActivity": "11:23 م",
       "lastActivityFull": "2026-12-13 23:23",
-      "ageMinutes": 119
+      "ageMinutes": 134
     },
     {
       "id": "writer",
@@ -153,7 +153,7 @@
       "status": "واقف",
       "lastActivity": "10:19 م",
       "lastActivityFull": "2026-12-13 22:19",
-      "ageMinutes": 182
+      "ageMinutes": 198
     },
     {
       "id": "scout",
@@ -167,7 +167,7 @@
       "status": "واقف",
       "lastActivity": "10:14 م",
       "lastActivityFull": "2026-12-13 22:14",
-      "ageMinutes": 187
+      "ageMinutes": 202
     },
     {
       "id": "analyst",
@@ -181,7 +181,7 @@
       "status": "واقف",
       "lastActivity": "10:04 م",
       "lastActivityFull": "2026-12-13 22:04",
-      "ageMinutes": 197
+      "ageMinutes": 212
     },
     {
       "id": "niche",
@@ -195,7 +195,7 @@
       "status": "واقف",
       "lastActivity": "10:04 م",
       "lastActivityFull": "2026-12-13 22:04",
-      "ageMinutes": 198
+      "ageMinutes": 213
     },
     {
       "id": "ytchan",
@@ -209,7 +209,7 @@
       "status": "واقف",
       "lastActivity": "6:11 م",
       "lastActivityFull": "2026-12-13 18:11",
-      "ageMinutes": 430
+      "ageMinutes": 445
     },
     {
       "id": "gm",
@@ -223,7 +223,7 @@
       "status": "واقف",
       "lastActivity": "9:50 م",
       "lastActivityFull": "2026-12-13 21:50",
-      "ageMinutes": 211
+      "ageMinutes": 226
     },
     {
       "id": "editor",
@@ -237,7 +237,7 @@
       "status": "واقف",
       "lastActivity": "4:16 م",
       "lastActivityFull": "2026-12-12 16:16",
-      "ageMinutes": 1985
+      "ageMinutes": 2001
     },
     {
       "id": "zigacct",
@@ -251,7 +251,7 @@
       "status": "واقف",
       "lastActivity": "10:09 ص",
       "lastActivityFull": "2026-12-13 10:09",
-      "ageMinutes": 912
+      "ageMinutes": 927
     },
     {
       "id": "hr",
@@ -265,7 +265,7 @@
       "status": "واقف",
       "lastActivity": "2:35 م",
       "lastActivityFull": "2026-12-13 14:35",
-      "ageMinutes": 646
+      "ageMinutes": 661
     },
     {
       "id": "sudan",
@@ -279,7 +279,7 @@
       "status": "واقف",
       "lastActivity": "6:30 م",
       "lastActivityFull": "2026-12-13 18:30",
-      "ageMinutes": 411
+      "ageMinutes": 427
     },
     {
       "id": "logger",
@@ -293,7 +293,7 @@
       "status": "واقف",
       "lastActivity": "10:01 م",
       "lastActivityFull": "2026-12-13 22:01",
-      "ageMinutes": 201
+      "ageMinutes": 216
     },
     {
       "id": "hegra",
@@ -307,7 +307,7 @@
       "status": "واقف",
       "lastActivity": "11:20 ص",
       "lastActivityFull": "2026-12-13 11:20",
-      "ageMinutes": 841
+      "ageMinutes": 857
     },
     {
       "id": "fbpage",
@@ -321,7 +321,7 @@
       "status": "مستني قرار",
       "lastActivity": "11:27 م",
       "lastActivityFull": "2026-12-09 23:27",
-      "ageMinutes": 5874
+      "ageMinutes": 5889
     },
     {
       "id": "pets",
@@ -335,7 +335,7 @@
       "status": "واقف",
       "lastActivity": "10:13 ص",
       "lastActivityFull": "2026-12-13 10:13",
-      "ageMinutes": 908
+      "ageMinutes": 923
     },
     {
       "id": "watch",
@@ -349,7 +349,7 @@
       "status": "واقف",
       "lastActivity": "10:01 م",
       "lastActivityFull": "2026-12-13 22:01",
-      "ageMinutes": 200
+      "ageMinutes": 215
     },
     {
       "id": "i2i",
@@ -375,9 +375,9 @@
       "task": "Read and follow the proactive-value-creation platform skill as your standing assignment.",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "1:17 ص",
-      "lastActivityFull": "2026-12-14 01:17",
-      "ageMinutes": 4
+      "lastActivity": "1:24 ص",
+      "lastActivityFull": "2026-12-14 01:24",
+      "ageMinutes": 13
     }
   ]
 }
