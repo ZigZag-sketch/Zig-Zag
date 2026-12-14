@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T15:40:56",
-  "readAtLabel": "14 ديسمبر 2026 — 3:40 م",
+  "readAt": "2026-12-14T16:02:55",
+  "readAtLabel": "14 ديسمبر 2026 — 4:02 م",
   "depts": [
     {
       "id": "d-admin",
@@ -118,6 +118,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "YouTube performance monitored every three hours",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "editor",
       "name": "المونتير",
       "title": "مونتاج الريلز",
@@ -137,18 +148,7 @@
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "YouTube performance monitored every three hours",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "status": "مستني قرار"
     },
     {
       "id": "analyst",
@@ -191,8 +191,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "reelprod",
