@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T18:15:50",
-  "readAtLabel": "14 ديسمبر 2026 — 6:15 م",
+  "readAt": "2026-12-14T19:08:29",
+  "readAtLabel": "14 ديسمبر 2026 — 7:08 م",
   "depts": [
     {
       "id": "d-admin",
@@ -136,8 +136,8 @@
       "room": "social",
       "senior": false,
       "task": "YouTube performance monitored every three hours",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "editor",
