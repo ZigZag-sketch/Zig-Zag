@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T08:35:13",
-  "readAtLabel": "14 ديسمبر 2026 — 8:35 ص",
+  "readAt": "2026-12-14T08:46:18",
+  "readAtLabel": "14 ديسمبر 2026 — 8:46 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -48,8 +48,8 @@
       "room": "creative",
       "senior": false,
       "task": "إخراج الريلز",
-      "tone": "idle",
-      "status": "مستني قرار"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "arch-shorts",
