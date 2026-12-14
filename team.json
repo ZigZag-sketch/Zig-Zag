@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T03:53:35",
-  "readAtLabel": "14 ديسمبر 2026 — 3:53 ص",
+  "readAt": "2026-12-14T04:04:24",
+  "readAtLabel": "14 ديسمبر 2026 — 4:04 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -42,7 +42,7 @@
       "status": "واقف",
       "lastActivity": "2:42 ص",
       "lastActivityFull": "2026-12-14 02:42",
-      "ageMinutes": 70
+      "ageMinutes": 81
     },
     {
       "id": "seniordir",
@@ -57,7 +57,7 @@
       "status": "واقف",
       "lastActivity": "2:45 ص",
       "lastActivityFull": "2026-12-14 02:45",
-      "ageMinutes": 67
+      "ageMinutes": 78
     },
     {
       "id": "gkjgsqs6",
@@ -68,11 +68,11 @@
       "openWork": "مفيش شغل مفتوح",
       "senior": false,
       "task": "You are the graphic designer for the user's animal reels — the Egyptians Kennels content",
-      "tone": "recent",
-      "status": "خلّص",
+      "tone": "off",
+      "status": "واقف",
       "lastActivity": "3:44 ص",
       "lastActivityFull": "2026-12-14 03:44",
-      "ageMinutes": 9
+      "ageMinutes": 20
     },
     {
       "id": "cg964mjc",
@@ -87,7 +87,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:00 ص",
       "lastActivityFull": "2026-12-14 03:00",
-      "ageMinutes": 53
+      "ageMinutes": 64
     },
     {
       "id": "re87f12a",
@@ -102,7 +102,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:06 ص",
       "lastActivityFull": "2026-12-14 03:06",
-      "ageMinutes": 47
+      "ageMinutes": 58
     },
     {
       "id": "editor",
@@ -117,7 +117,7 @@
       "status": "واقف",
       "lastActivity": "2:46 ص",
       "lastActivityFull": "2026-12-14 02:46",
-      "ageMinutes": 67
+      "ageMinutes": 78
     },
     {
       "id": "r6f8d0jw",
@@ -128,11 +128,11 @@
       "openWork": "مفيش شغل مفتوح",
       "senior": false,
       "task": "You are the editorial director and the quality gate for everything this operation produces",
-      "tone": "recent",
-      "status": "خلّص",
+      "tone": "off",
+      "status": "واقف",
       "lastActivity": "3:44 ص",
       "lastActivityFull": "2026-12-14 03:44",
-      "ageMinutes": 8
+      "ageMinutes": 19
     },
     {
       "id": "sudan",
@@ -147,7 +147,22 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:33 ص",
       "lastActivityFull": "2026-12-14 03:33",
-      "ageMinutes": 20
+      "ageMinutes": 31
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "openWork": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "live",
+      "status": "شغال دلوقتي",
+      "lastActivity": "4:03 ص",
+      "lastActivityFull": "2026-12-14 04:03",
+      "ageMinutes": 0
     },
     {
       "id": "three_d",
@@ -162,7 +177,7 @@
       "status": "واقف",
       "lastActivity": "2:19 ص",
       "lastActivityFull": "2026-12-14 02:19",
-      "ageMinutes": 94
+      "ageMinutes": 105
     },
     {
       "id": "writer",
@@ -177,7 +192,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:20 ص",
       "lastActivityFull": "2026-12-14 02:20",
-      "ageMinutes": 92
+      "ageMinutes": 103
     },
     {
       "id": "watch",
@@ -192,7 +207,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:57 ص",
       "lastActivityFull": "2026-12-14 02:57",
-      "ageMinutes": 55
+      "ageMinutes": 66
     },
     {
       "id": "zigacct",
@@ -207,7 +222,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:15 ص",
       "lastActivityFull": "2026-12-14 03:15",
-      "ageMinutes": 38
+      "ageMinutes": 49
     },
     {
       "id": "reelprod",
@@ -222,7 +237,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "12:43 ص",
       "lastActivityFull": "2026-12-14 00:43",
-      "ageMinutes": 189
+      "ageMinutes": 200
     },
     {
       "id": "analyst",
@@ -237,7 +252,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:06 ص",
       "lastActivityFull": "2026-12-14 02:06",
-      "ageMinutes": 107
+      "ageMinutes": 118
     },
     {
       "id": "niche",
@@ -252,7 +267,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:09 ص",
       "lastActivityFull": "2026-12-14 02:09",
-      "ageMinutes": 103
+      "ageMinutes": 114
     },
     {
       "id": "5hnr8w8k",
@@ -267,7 +282,7 @@
       "status": "واقف",
       "lastActivity": "1:50 ص",
       "lastActivityFull": "2026-12-14 01:50",
-      "ageMinutes": 122
+      "ageMinutes": 133
     },
     {
       "id": "fbpage",
@@ -282,7 +297,7 @@
       "status": "مستني قرار",
       "lastActivity": "3:11 ص",
       "lastActivityFull": "2026-12-14 03:11",
-      "ageMinutes": 42
+      "ageMinutes": 53
     },
     {
       "id": "gm",
@@ -293,11 +308,11 @@
       "openWork": "مفيش شغل مفتوح",
       "senior": true,
       "task": "You are the General Manager of the user's Z Media operation",
-      "tone": "off",
-      "status": "واقف",
-      "lastActivity": "3:27 ص",
-      "lastActivityFull": "2026-12-14 03:27",
-      "ageMinutes": 26
+      "tone": "recent",
+      "status": "خلّص",
+      "lastActivity": "3:55 ص",
+      "lastActivityFull": "2026-12-14 03:55",
+      "ageMinutes": 9
     },
     {
       "id": "scout",
@@ -312,7 +327,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:10 ص",
       "lastActivityFull": "2026-12-14 02:10",
-      "ageMinutes": 102
+      "ageMinutes": 113
     },
     {
       "id": "ytchan",
@@ -327,7 +342,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "6:11 م",
       "lastActivityFull": "2026-12-13 18:11",
-      "ageMinutes": 581
+      "ageMinutes": 592
     },
     {
       "id": "hr",
@@ -342,7 +357,7 @@
       "status": "واقف",
       "lastActivity": "2:35 م",
       "lastActivityFull": "2026-12-13 14:35",
-      "ageMinutes": 797
+      "ageMinutes": 808
     },
     {
       "id": "logger",
@@ -357,22 +372,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:01 م",
       "lastActivityFull": "2026-12-13 22:01",
-      "ageMinutes": 352
-    },
-    {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "openWork": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "11:20 ص",
-      "lastActivityFull": "2026-12-13 11:20",
-      "ageMinutes": 993
+      "ageMinutes": 363
     },
     {
       "id": "pets",
@@ -387,7 +387,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:13 ص",
       "lastActivityFull": "2026-12-13 10:13",
-      "ageMinutes": 1059
+      "ageMinutes": 1070
     },
     {
       "id": "i2i",
@@ -417,7 +417,7 @@
       "status": "واقف",
       "lastActivity": "1:24 ص",
       "lastActivityFull": "2026-12-14 01:24",
-      "ageMinutes": 149
+      "ageMinutes": 159
     }
   ]
 }
