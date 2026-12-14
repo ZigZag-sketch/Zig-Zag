@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T22:31:53",
-  "readAtLabel": "14 ديسمبر 2026 — 10:31 م",
+  "readAt": "2026-12-14T22:37:46",
+  "readAtLabel": "14 ديسمبر 2026 — 10:37 م",
   "depts": [
     {
       "id": "d-admin",
@@ -92,8 +92,8 @@
       "room": "hr",
       "senior": false,
       "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "reelprod",
