@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T02:36:52",
-  "readAtLabel": "14 ديسمبر 2026 — 2:36 ص",
+  "readAt": "2026-12-14T02:42:19",
+  "readAtLabel": "14 ديسمبر 2026 — 2:42 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -40,8 +40,23 @@
       "task": "You are the Shorts producer for the YouTube channel وثيقة صفر, a standing role in Z Media",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "2:35 ص",
-      "lastActivityFull": "2026-12-14 02:35",
+      "lastActivity": "2:40 ص",
+      "lastActivityFull": "2026-12-14 02:40",
+      "ageMinutes": 1
+    },
+    {
+      "id": "seniordir",
+      "name": "مخرج ريلز سينيور",
+      "title": "إخراج الريلز",
+      "deptId": "d-prod",
+      "room": "creative",
+      "openWork": "مفيش شغل مفتوح",
+      "senior": false,
+      "task": "You are a senior reels director, brought in because the existing designer's work was rejected by the owner",
+      "tone": "live",
+      "status": "شغال دلوقتي",
+      "lastActivity": "2:42 ص",
+      "lastActivityFull": "2026-12-14 02:42",
       "ageMinutes": 0
     },
     {
@@ -57,22 +72,7 @@
       "status": "واقف",
       "lastActivity": "1:41 ص",
       "lastActivityFull": "2026-12-14 01:41",
-      "ageMinutes": 55
-    },
-    {
-      "id": "seniordir",
-      "name": "مخرج ريلز سينيور",
-      "title": "إخراج الريلز",
-      "deptId": "d-prod",
-      "room": "creative",
-      "openWork": "مفيش شغل مفتوح",
-      "senior": false,
-      "task": "You are a senior reels director, brought in because the existing designer's work was rejected by the owner",
-      "tone": "live",
-      "status": "شغال دلوقتي",
-      "lastActivity": "2:36 ص",
-      "lastActivityFull": "2026-12-14 02:36",
-      "ageMinutes": 0
+      "ageMinutes": 60
     },
     {
       "id": "cg964mjc",
@@ -85,8 +85,8 @@
       "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "2:36 ص",
-      "lastActivityFull": "2026-12-14 02:36",
+      "lastActivity": "2:42 ص",
+      "lastActivityFull": "2026-12-14 02:42",
       "ageMinutes": 0
     },
     {
@@ -100,8 +100,8 @@
       "task": "You are the fast reels editor for the Facebook account \"Zig Zag\", a standing role in Z Media",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "2:36 ص",
-      "lastActivityFull": "2026-12-14 02:36",
+      "lastActivity": "2:42 ص",
+      "lastActivityFull": "2026-12-14 02:42",
       "ageMinutes": 0
     },
     {
@@ -115,8 +115,8 @@
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "2:36 ص",
-      "lastActivityFull": "2026-12-14 02:36",
+      "lastActivity": "2:42 ص",
+      "lastActivityFull": "2026-12-14 02:42",
       "ageMinutes": 0
     },
     {
@@ -132,7 +132,7 @@
       "status": "واقف",
       "lastActivity": "2:20 ص",
       "lastActivityFull": "2026-12-14 02:20",
-      "ageMinutes": 16
+      "ageMinutes": 21
     },
     {
       "id": "three_d",
@@ -147,7 +147,7 @@
       "status": "واقف",
       "lastActivity": "2:19 ص",
       "lastActivityFull": "2026-12-14 02:19",
-      "ageMinutes": 17
+      "ageMinutes": 23
     },
     {
       "id": "writer",
@@ -162,7 +162,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:20 ص",
       "lastActivityFull": "2026-12-14 02:20",
-      "ageMinutes": 16
+      "ageMinutes": 21
     },
     {
       "id": "reelprod",
@@ -177,7 +177,7 @@
       "status": "مستني قرار",
       "lastActivity": "12:43 ص",
       "lastActivityFull": "2026-12-14 00:43",
-      "ageMinutes": 112
+      "ageMinutes": 118
     },
     {
       "id": "analyst",
@@ -192,7 +192,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:06 ص",
       "lastActivityFull": "2026-12-14 02:06",
-      "ageMinutes": 30
+      "ageMinutes": 36
     },
     {
       "id": "niche",
@@ -207,7 +207,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:09 ص",
       "lastActivityFull": "2026-12-14 02:09",
-      "ageMinutes": 26
+      "ageMinutes": 32
     },
     {
       "id": "5hnr8w8k",
@@ -222,7 +222,7 @@
       "status": "واقف",
       "lastActivity": "1:50 ص",
       "lastActivityFull": "2026-12-14 01:50",
-      "ageMinutes": 45
+      "ageMinutes": 51
     },
     {
       "id": "zigacct",
@@ -237,7 +237,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:22 ص",
       "lastActivityFull": "2026-12-14 02:22",
-      "ageMinutes": 14
+      "ageMinutes": 19
     },
     {
       "id": "watch",
@@ -252,7 +252,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "1:58 ص",
       "lastActivityFull": "2026-12-14 01:58",
-      "ageMinutes": 38
+      "ageMinutes": 43
     },
     {
       "id": "gm",
@@ -263,11 +263,11 @@
       "openWork": "مفيش شغل مفتوح",
       "senior": true,
       "task": "You are the General Manager of the user's Z Media operation",
-      "tone": "recent",
-      "status": "خلّص",
+      "tone": "off",
+      "status": "واقف",
       "lastActivity": "2:26 ص",
       "lastActivityFull": "2026-12-14 02:26",
-      "ageMinutes": 9
+      "ageMinutes": 15
     },
     {
       "id": "scout",
@@ -282,7 +282,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:10 ص",
       "lastActivityFull": "2026-12-14 02:10",
-      "ageMinutes": 25
+      "ageMinutes": 31
     },
     {
       "id": "ytchan",
@@ -297,7 +297,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "6:11 م",
       "lastActivityFull": "2026-12-13 18:11",
-      "ageMinutes": 505
+      "ageMinutes": 510
     },
     {
       "id": "hr",
@@ -312,7 +312,7 @@
       "status": "واقف",
       "lastActivity": "2:35 م",
       "lastActivityFull": "2026-12-13 14:35",
-      "ageMinutes": 721
+      "ageMinutes": 726
     },
     {
       "id": "sudan",
@@ -327,7 +327,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "6:30 م",
       "lastActivityFull": "2026-12-13 18:30",
-      "ageMinutes": 486
+      "ageMinutes": 491
     },
     {
       "id": "logger",
@@ -342,7 +342,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:01 م",
       "lastActivityFull": "2026-12-13 22:01",
-      "ageMinutes": 275
+      "ageMinutes": 281
     },
     {
       "id": "hegra",
@@ -357,7 +357,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "11:20 ص",
       "lastActivityFull": "2026-12-13 11:20",
-      "ageMinutes": 916
+      "ageMinutes": 921
     },
     {
       "id": "fbpage",
@@ -372,7 +372,7 @@
       "status": "مستني قرار",
       "lastActivity": "11:27 م",
       "lastActivityFull": "2026-12-09 23:27",
-      "ageMinutes": 5949
+      "ageMinutes": 5954
     },
     {
       "id": "pets",
@@ -387,7 +387,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:13 ص",
       "lastActivityFull": "2026-12-13 10:13",
-      "ageMinutes": 983
+      "ageMinutes": 988
     },
     {
       "id": "i2i",
@@ -417,7 +417,7 @@
       "status": "واقف",
       "lastActivity": "1:24 ص",
       "lastActivityFull": "2026-12-14 01:24",
-      "ageMinutes": 72
+      "ageMinutes": 77
     }
   ]
 }
