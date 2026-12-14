@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T20:01:58",
-  "readAtLabel": "14 ديسمبر 2026 — 8:01 م",
+  "readAt": "2026-12-14T20:08:53",
+  "readAtLabel": "14 ديسمبر 2026 — 8:08 م",
   "depts": [
     {
       "id": "d-admin",
@@ -151,17 +151,6 @@
       "status": "واقف"
     },
     {
-      "id": "analyst",
-      "name": "الأناليست",
-      "title": "أرقام القناة والمنصات",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
       "id": "fbpage",
       "name": "وكيل صفحة فيسبوك",
       "title": "ريلز الصفحة",
@@ -171,6 +160,17 @@
       "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "analyst",
+      "name": "الأناليست",
+      "title": "أرقام القناة والمنصات",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "three_d",
@@ -202,8 +202,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "reelprod",
