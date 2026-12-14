@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T17:47:16",
-  "readAtLabel": "14 ديسمبر 2026 — 5:47 م",
+  "readAt": "2026-12-14T18:03:55",
+  "readAtLabel": "14 ديسمبر 2026 — 6:03 م",
   "depts": [
     {
       "id": "d-admin",
@@ -103,8 +103,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "writer",
@@ -191,8 +191,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "reelprod",
