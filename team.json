@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T16:08:23",
-  "readAtLabel": "14 ديسمبر 2026 — 4:08 م",
+  "readAt": "2026-12-14T16:13:49",
+  "readAtLabel": "14 ديسمبر 2026 — 4:13 م",
   "depts": [
     {
       "id": "d-admin",
@@ -125,8 +125,8 @@
       "room": "social",
       "senior": false,
       "task": "YouTube performance monitored every three hours",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
@@ -191,8 +191,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "reelprod",
