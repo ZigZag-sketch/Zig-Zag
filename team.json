@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T03:26:09",
-  "readAtLabel": "14 ديسمبر 2026 — 3:26 ص",
+  "readAt": "2026-12-14T03:31:38",
+  "readAtLabel": "14 ديسمبر 2026 — 3:31 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -42,7 +42,7 @@
       "status": "واقف",
       "lastActivity": "2:42 ص",
       "lastActivityFull": "2026-12-14 02:42",
-      "ageMinutes": 43
+      "ageMinutes": 48
     },
     {
       "id": "seniordir",
@@ -57,7 +57,7 @@
       "status": "واقف",
       "lastActivity": "2:45 ص",
       "lastActivityFull": "2026-12-14 02:45",
-      "ageMinutes": 40
+      "ageMinutes": 45
     },
     {
       "id": "gkjgsqs6",
@@ -70,9 +70,9 @@
       "task": "You are the graphic designer for the user's animal reels — the Egyptians Kennels content",
       "tone": "live",
       "status": "شغال دلوقتي",
-      "lastActivity": "3:26 ص",
-      "lastActivityFull": "2026-12-14 03:26",
-      "ageMinutes": 0
+      "lastActivity": "3:29 ص",
+      "lastActivityFull": "2026-12-14 03:29",
+      "ageMinutes": 2
     },
     {
       "id": "cg964mjc",
@@ -87,7 +87,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:00 ص",
       "lastActivityFull": "2026-12-14 03:00",
-      "ageMinutes": 26
+      "ageMinutes": 31
     },
     {
       "id": "re87f12a",
@@ -102,7 +102,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:06 ص",
       "lastActivityFull": "2026-12-14 03:06",
-      "ageMinutes": 20
+      "ageMinutes": 25
     },
     {
       "id": "editor",
@@ -117,7 +117,7 @@
       "status": "واقف",
       "lastActivity": "2:46 ص",
       "lastActivityFull": "2026-12-14 02:46",
-      "ageMinutes": 39
+      "ageMinutes": 45
     },
     {
       "id": "r6f8d0jw",
@@ -132,7 +132,7 @@
       "status": "واقف",
       "lastActivity": "2:59 ص",
       "lastActivityFull": "2026-12-14 02:59",
-      "ageMinutes": 26
+      "ageMinutes": 31
     },
     {
       "id": "sudan",
@@ -147,7 +147,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:03 ص",
       "lastActivityFull": "2026-12-14 03:03",
-      "ageMinutes": 22
+      "ageMinutes": 28
     },
     {
       "id": "three_d",
@@ -162,7 +162,7 @@
       "status": "واقف",
       "lastActivity": "2:19 ص",
       "lastActivityFull": "2026-12-14 02:19",
-      "ageMinutes": 67
+      "ageMinutes": 72
     },
     {
       "id": "writer",
@@ -177,7 +177,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:20 ص",
       "lastActivityFull": "2026-12-14 02:20",
-      "ageMinutes": 65
+      "ageMinutes": 70
     },
     {
       "id": "watch",
@@ -192,7 +192,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:57 ص",
       "lastActivityFull": "2026-12-14 02:57",
-      "ageMinutes": 28
+      "ageMinutes": 33
     },
     {
       "id": "zigacct",
@@ -207,7 +207,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:15 ص",
       "lastActivityFull": "2026-12-14 03:15",
-      "ageMinutes": 11
+      "ageMinutes": 16
     },
     {
       "id": "reelprod",
@@ -222,7 +222,7 @@
       "status": "مستني قرار",
       "lastActivity": "12:43 ص",
       "lastActivityFull": "2026-12-14 00:43",
-      "ageMinutes": 162
+      "ageMinutes": 167
     },
     {
       "id": "analyst",
@@ -237,7 +237,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:06 ص",
       "lastActivityFull": "2026-12-14 02:06",
-      "ageMinutes": 80
+      "ageMinutes": 85
     },
     {
       "id": "niche",
@@ -252,7 +252,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:09 ص",
       "lastActivityFull": "2026-12-14 02:09",
-      "ageMinutes": 76
+      "ageMinutes": 81
     },
     {
       "id": "5hnr8w8k",
@@ -267,7 +267,7 @@
       "status": "واقف",
       "lastActivity": "1:50 ص",
       "lastActivityFull": "2026-12-14 01:50",
-      "ageMinutes": 95
+      "ageMinutes": 100
     },
     {
       "id": "fbpage",
@@ -282,7 +282,7 @@
       "status": "مستني قرار",
       "lastActivity": "3:11 ص",
       "lastActivityFull": "2026-12-14 03:11",
-      "ageMinutes": 15
+      "ageMinutes": 20
     },
     {
       "id": "gm",
@@ -293,11 +293,11 @@
       "openWork": "مفيش شغل مفتوح",
       "senior": true,
       "task": "You are the General Manager of the user's Z Media operation",
-      "tone": "off",
-      "status": "واقف",
-      "lastActivity": "2:26 ص",
-      "lastActivityFull": "2026-12-14 02:26",
-      "ageMinutes": 59
+      "tone": "live",
+      "status": "شغال دلوقتي",
+      "lastActivity": "3:27 ص",
+      "lastActivityFull": "2026-12-14 03:27",
+      "ageMinutes": 4
     },
     {
       "id": "scout",
@@ -312,7 +312,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:10 ص",
       "lastActivityFull": "2026-12-14 02:10",
-      "ageMinutes": 75
+      "ageMinutes": 80
     },
     {
       "id": "ytchan",
@@ -327,7 +327,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "6:11 م",
       "lastActivityFull": "2026-12-13 18:11",
-      "ageMinutes": 554
+      "ageMinutes": 559
     },
     {
       "id": "hr",
@@ -342,7 +342,7 @@
       "status": "واقف",
       "lastActivity": "2:35 م",
       "lastActivityFull": "2026-12-13 14:35",
-      "ageMinutes": 770
+      "ageMinutes": 775
     },
     {
       "id": "logger",
@@ -357,7 +357,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:01 م",
       "lastActivityFull": "2026-12-13 22:01",
-      "ageMinutes": 324
+      "ageMinutes": 330
     },
     {
       "id": "hegra",
@@ -372,7 +372,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "11:20 ص",
       "lastActivityFull": "2026-12-13 11:20",
-      "ageMinutes": 965
+      "ageMinutes": 971
     },
     {
       "id": "pets",
@@ -387,7 +387,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:13 ص",
       "lastActivityFull": "2026-12-13 10:13",
-      "ageMinutes": 1032
+      "ageMinutes": 1038
     },
     {
       "id": "i2i",
@@ -417,7 +417,7 @@
       "status": "واقف",
       "lastActivity": "1:24 ص",
       "lastActivityFull": "2026-12-14 01:24",
-      "ageMinutes": 121
+      "ageMinutes": 127
     }
   ]
 }
