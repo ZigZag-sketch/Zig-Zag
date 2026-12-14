@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T00:16:30",
-  "readAtLabel": "15 ديسمبر 2026 — 12:16 ص",
+  "readAt": "2026-12-15T00:27:25",
+  "readAtLabel": "15 ديسمبر 2026 — 12:27 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,6 +36,28 @@
   ],
   "people": [
     {
+      "id": "zig-zag",
+      "name": "شورت كورة مصري — Zig Zag",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "gm",
       "name": "المدير العام",
       "title": "إدارة الفريق والقرارات",
@@ -43,8 +65,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "agent-426bf5",
@@ -89,17 +111,6 @@
       "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
       "tone": "idle",
       "status": "مستني قرار"
-    },
-    {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "arch-shorts",
