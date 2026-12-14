@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T09:02:49",
-  "readAtLabel": "14 ديسمبر 2026 — 9:02 ص",
+  "readAt": "2026-12-14T09:08:24",
+  "readAtLabel": "14 ديسمبر 2026 — 9:08 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -70,8 +70,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "maarib-short",
@@ -92,8 +92,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "writer",
@@ -103,8 +103,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز Зиг Заг اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "sudan",
@@ -138,6 +138,17 @@
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "analyst",
+      "name": "الأناليست",
+      "title": "أرقام القناة والمنصات",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "three_d",
@@ -193,17 +204,6 @@
       "task": "وكيل",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "analyst",
-      "name": "الأناليست",
-      "title": "أرقام القناة والمنصات",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "niche",
