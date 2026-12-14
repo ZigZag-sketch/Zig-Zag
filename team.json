@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T20:47:10",
-  "readAtLabel": "14 ديسمبر 2026 — 8:47 م",
+  "readAt": "2026-12-14T21:33:58",
+  "readAtLabel": "14 ديسمبر 2026 — 9:33 م",
   "depts": [
     {
       "id": "d-admin",
@@ -52,6 +52,17 @@
       "status": "واقف"
     },
     {
+      "id": "arch-shorts",
+      "name": "شورتس الأخبار الأثرية — وثيقة صفر",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
       "id": "animal-gfx",
       "name": "جرافيك ديزاينر — ريلز الحيوانات",
       "title": "وكيل",
@@ -61,17 +72,6 @@
       "task": "وكيل",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "arch-shorts",
-      "name": "شورتس الأخبار الأثرية — وثيقة صفر",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
@@ -103,8 +103,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "writer",
@@ -202,8 +202,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "reelprod",
