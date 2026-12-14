@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T01:33:20",
-  "readAtLabel": "15 ديسمبر 2026 — 1:33 ص",
+  "readAt": "2026-12-15T01:38:37",
+  "readAtLabel": "15 ديسمبر 2026 — 1:38 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "creative",
       "senior": false,
       "task": "شورتس وثيقة صفر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "scout",
