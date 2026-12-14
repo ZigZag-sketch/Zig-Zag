@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T16:13:49",
-  "readAtLabel": "14 ديسمبر 2026 — 4:13 م",
+  "readAt": "2026-12-14T16:19:18",
+  "readAtLabel": "14 ديسمبر 2026 — 4:19 م",
   "depts": [
     {
       "id": "d-admin",
@@ -118,17 +118,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "YouTube performance monitored every three hours",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "hegra",
       "name": "منتج حلقة الحِجر",
       "title": "إنتاج الحلقات",
@@ -138,6 +127,17 @@
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
       "status": "مستني قرار"
+    },
+    {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "YouTube performance monitored every three hours",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "editor",
