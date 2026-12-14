@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T09:13:45",
-  "readAtLabel": "14 ديسمبر 2026 — 9:13 ص",
+  "readAt": "2026-12-14T09:19:17",
+  "readAtLabel": "14 ديسمبر 2026 — 9:19 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -52,17 +52,6 @@
       "status": "واقف"
     },
     {
-      "id": "arch-shorts",
-      "name": "شورتس الأخبار الأثرية — وثيقة صفر",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
       "id": "animal-gfx",
       "name": "جرافيك ديزاينر — ريلز الحيوانات",
       "title": "وكيل",
@@ -72,6 +61,17 @@
       "task": "وكيل",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "arch-shorts",
+      "name": "شورتس الأخبار الأثرية — وثيقة صفر",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "maarib-short",
@@ -136,8 +136,8 @@
       "room": "hr",
       "senior": false,
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "hegra",
