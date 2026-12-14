@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T08:02:09",
-  "readAtLabel": "14 ديسمبر 2026 — 8:02 ص",
+  "readAt": "2026-12-14T08:07:37",
+  "readAtLabel": "14 ديسمبر 2026 — 8:07 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -42,7 +42,7 @@
       "status": "واقف",
       "lastActivity": "2:42 ص",
       "lastActivityFull": "2026-12-14 02:42",
-      "ageMinutes": 319
+      "ageMinutes": 324
     },
     {
       "id": "re87f12a",
@@ -57,7 +57,7 @@
       "status": "مستني قرار",
       "lastActivity": "7:05 ص",
       "lastActivityFull": "2026-12-14 07:05",
-      "ageMinutes": 57
+      "ageMinutes": 62
     },
     {
       "id": "seniordir",
@@ -72,7 +72,7 @@
       "status": "واقف",
       "lastActivity": "2:45 ص",
       "lastActivityFull": "2026-12-14 02:45",
-      "ageMinutes": 316
+      "ageMinutes": 321
     },
     {
       "id": "gkjgsqs6",
@@ -87,7 +87,7 @@
       "status": "واقف",
       "lastActivity": "3:44 ص",
       "lastActivityFull": "2026-12-14 03:44",
-      "ageMinutes": 257
+      "ageMinutes": 263
     },
     {
       "id": "cg964mjc",
@@ -102,7 +102,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:00 ص",
       "lastActivityFull": "2026-12-14 03:00",
-      "ageMinutes": 302
+      "ageMinutes": 307
     },
     {
       "id": "r6f8d0jw",
@@ -117,7 +117,7 @@
       "status": "واقف",
       "lastActivity": "7:31 ص",
       "lastActivityFull": "2026-12-14 07:31",
-      "ageMinutes": 30
+      "ageMinutes": 36
     },
     {
       "id": "sudan",
@@ -132,7 +132,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "7:41 ص",
       "lastActivityFull": "2026-12-14 07:41",
-      "ageMinutes": 20
+      "ageMinutes": 26
     },
     {
       "id": "editor",
@@ -147,7 +147,7 @@
       "status": "واقف",
       "lastActivity": "2:46 ص",
       "lastActivityFull": "2026-12-14 02:46",
-      "ageMinutes": 315
+      "ageMinutes": 321
     },
     {
       "id": "hegra",
@@ -162,7 +162,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "4:25 ص",
       "lastActivityFull": "2026-12-14 04:25",
-      "ageMinutes": 216
+      "ageMinutes": 221
     },
     {
       "id": "three_d",
@@ -177,7 +177,7 @@
       "status": "واقف",
       "lastActivity": "2:19 ص",
       "lastActivityFull": "2026-12-14 02:19",
-      "ageMinutes": 343
+      "ageMinutes": 348
     },
     {
       "id": "watch",
@@ -192,7 +192,7 @@
       "status": "شغال دلوقتي",
       "lastActivity": "8:02 ص",
       "lastActivityFull": "2026-12-14 08:02",
-      "ageMinutes": 0
+      "ageMinutes": 5
     },
     {
       "id": "writer",
@@ -207,7 +207,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:20 ص",
       "lastActivityFull": "2026-12-14 02:20",
-      "ageMinutes": 341
+      "ageMinutes": 346
     },
     {
       "id": "zigacct",
@@ -222,7 +222,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:15 ص",
       "lastActivityFull": "2026-12-14 03:15",
-      "ageMinutes": 287
+      "ageMinutes": 292
     },
     {
       "id": "reelprod",
@@ -237,7 +237,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "12:43 ص",
       "lastActivityFull": "2026-12-14 00:43",
-      "ageMinutes": 438
+      "ageMinutes": 443
     },
     {
       "id": "analyst",
@@ -252,7 +252,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:06 ص",
       "lastActivityFull": "2026-12-14 02:06",
-      "ageMinutes": 356
+      "ageMinutes": 361
     },
     {
       "id": "niche",
@@ -267,7 +267,22 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:09 ص",
       "lastActivityFull": "2026-12-14 02:09",
-      "ageMinutes": 352
+      "ageMinutes": 357
+    },
+    {
+      "id": "logger",
+      "name": "مسجل النشاط",
+      "title": "Command Center",
+      "deptId": "d-dev",
+      "room": "hr",
+      "openWork": "Activity Command Center dashboard live, with continuous logging",
+      "senior": false,
+      "task": "Activity Command Center dashboard live, with continuous logging",
+      "tone": "live",
+      "status": "شغال دلوقتي",
+      "lastActivity": "8:03 ص",
+      "lastActivityFull": "2026-12-14 08:03",
+      "ageMinutes": 3
     },
     {
       "id": "5hnr8w8k",
@@ -282,7 +297,7 @@
       "status": "واقف",
       "lastActivity": "1:50 ص",
       "lastActivityFull": "2026-12-14 01:50",
-      "ageMinutes": 371
+      "ageMinutes": 376
     },
     {
       "id": "gm",
@@ -297,7 +312,7 @@
       "status": "واقف",
       "lastActivity": "5:55 ص",
       "lastActivityFull": "2026-12-14 05:55",
-      "ageMinutes": 126
+      "ageMinutes": 132
     },
     {
       "id": "fbpage",
@@ -312,22 +327,7 @@
       "status": "مستني قرار",
       "lastActivity": "3:11 ص",
       "lastActivityFull": "2026-12-14 03:11",
-      "ageMinutes": 291
-    },
-    {
-      "id": "logger",
-      "name": "مسجل النشاط",
-      "title": "Command Center",
-      "deptId": "d-dev",
-      "room": "hr",
-      "openWork": "Activity Command Center dashboard live, with continuous logging",
-      "senior": false,
-      "task": "Activity Command Center dashboard live, with continuous logging",
-      "tone": "live",
-      "status": "شغال دلوقتي",
-      "lastActivity": "8:02 ص",
-      "lastActivityFull": "2026-12-14 08:02",
-      "ageMinutes": -1
+      "ageMinutes": 296
     },
     {
       "id": "scout",
@@ -342,7 +342,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:10 ص",
       "lastActivityFull": "2026-12-14 02:10",
-      "ageMinutes": 351
+      "ageMinutes": 356
     },
     {
       "id": "ytchan",
@@ -357,7 +357,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "6:11 م",
       "lastActivityFull": "2026-12-13 18:11",
-      "ageMinutes": 830
+      "ageMinutes": 835
     },
     {
       "id": "hr",
@@ -372,7 +372,7 @@
       "status": "واقف",
       "lastActivity": "2:35 م",
       "lastActivityFull": "2026-12-13 14:35",
-      "ageMinutes": 1046
+      "ageMinutes": 1051
     },
     {
       "id": "pets",
@@ -387,7 +387,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:13 ص",
       "lastActivityFull": "2026-12-13 10:13",
-      "ageMinutes": 1308
+      "ageMinutes": 1314
     },
     {
       "id": "i2i",
@@ -417,7 +417,7 @@
       "status": "واقف",
       "lastActivity": "1:24 ص",
       "lastActivityFull": "2026-12-14 01:24",
-      "ageMinutes": 397
+      "ageMinutes": 403
     }
   ]
 }
