@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T08:46:18",
-  "readAtLabel": "14 ديسمبر 2026 — 8:46 ص",
+  "readAt": "2026-12-14T09:02:49",
+  "readAtLabel": "14 ديسمبر 2026 — 9:02 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -48,8 +48,8 @@
       "room": "creative",
       "senior": false,
       "task": "إخراج الريلز",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "arch-shorts",
@@ -92,8 +92,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "writer",
@@ -103,8 +103,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز Зиг Заг اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "sudan",
