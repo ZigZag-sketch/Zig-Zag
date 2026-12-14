@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T22:54:17",
-  "readAtLabel": "14 ديسمبر 2026 — 10:54 م",
+  "readAt": "2026-12-14T22:59:47",
+  "readAtLabel": "14 ديسمبر 2026 — 10:59 م",
   "depts": [
     {
       "id": "d-admin",
@@ -26,6 +26,12 @@
       "name": "التقارير والتطوير",
       "room": "hr",
       "color": "#7f8fa6"
+    },
+    {
+      "id": "d-team",
+      "name": "غير مصنّف",
+      "room": "hr",
+      "color": "#9c8f86"
     }
   ],
   "people": [
@@ -41,17 +47,6 @@
       "status": "واقف"
     },
     {
-      "id": "seniordir",
-      "name": "مخرج ريلز سينيور",
-      "title": "إخراج الريلز",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "إخراج الريلز",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "arch-shorts",
       "name": "شورتس الأخبار الأثرية — وثيقة صفر",
       "title": "وكيل",
@@ -63,15 +58,15 @@
       "status": "شغال دلوقتي"
     },
     {
-      "id": "animal-gfx",
-      "name": "جرافيك ديزاينر — ريلز الحيوانات",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
+      "id": "agent-e0633c",
+      "name": "منتج الريلز",
+      "title": "ريلز زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
       "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "hegra",
@@ -85,13 +80,13 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "reelprod",
-      "name": "منتج الريلز",
-      "title": "ريلز زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
       "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "task": "وكيل",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -105,17 +100,6 @@
       "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
       "tone": "idle",
       "status": "مستني قرار"
-    },
-    {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "writer",
@@ -158,19 +142,8 @@
       "room": "social",
       "senior": false,
       "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "recent",
-      "status": "خلّص"
-    },
-    {
-      "id": "editor",
-      "name": "المونتير",
-      "title": "مونتاج الريلز",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "مونتاج الريلز",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "analyst",
@@ -195,6 +168,17 @@
       "status": "واقف"
     },
     {
+      "id": "zig-zag-combined",
+      "name": "Zig Zag combined logo designs",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "لوجو زيج زاج مدمج: إنجليزي فوق وعربي تحت، بعدة ألوان",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "gm",
       "name": "المدير العام",
       "title": "إدارة الفريق والقرارات",
@@ -215,17 +199,6 @@
       "task": "Instagram + Meta business account for Zig Zag",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "animal-research",
-      "name": "بحث ريلز الحيوانات",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "niche",
@@ -261,13 +234,13 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "5f4w86tv",
-      "name": "Zig Zag combined logo designs",
+      "id": "agent-fa150f",
+      "name": "نشر تيتي نفر ١ الضهر",
       "title": "وكيل",
-      "deptId": "d-dev",
+      "deptId": "d-team",
       "room": "hr",
       "senior": false,
-      "task": "لوجو زيج زاج مدمج: إنجليزي فوق وعربي تحت، بعدة ألوان",
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "live",
       "status": "شغال دلوقتي"
     }
