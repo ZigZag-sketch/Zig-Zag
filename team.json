@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T16:02:55",
-  "readAtLabel": "14 ديسمبر 2026 — 4:02 م",
+  "readAt": "2026-12-14T16:08:23",
+  "readAtLabel": "14 ديسمبر 2026 — 4:08 م",
   "depts": [
     {
       "id": "d-admin",
@@ -129,17 +129,6 @@
       "status": "شغال دلوقتي"
     },
     {
-      "id": "editor",
-      "name": "المونتير",
-      "title": "مونتاج الريلز",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "مونتاج الريلز",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "hegra",
       "name": "منتج حلقة الحِجر",
       "title": "إنتاج الحلقات",
@@ -149,6 +138,17 @@
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
       "status": "مستني قرار"
+    },
+    {
+      "id": "editor",
+      "name": "المونتير",
+      "title": "مونتاج الريلز",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "مونتاج الريلز",
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "analyst",
@@ -191,8 +191,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "reelprod",
