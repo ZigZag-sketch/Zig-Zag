@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T10:25:02",
-  "readAtLabel": "14 ديسمبر 2026 — 10:25 ص",
+  "readAt": "2026-12-14T10:30:46",
+  "readAtLabel": "14 ديسمبر 2026 — 10:30 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -70,8 +70,8 @@
       "room": "hr",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "maarib-short",
@@ -92,8 +92,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "writer",
@@ -114,8 +114,8 @@
       "room": "creative",
       "senior": false,
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "editor",
