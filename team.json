@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T11:42:11",
-  "readAtLabel": "14 ديسمبر 2026 — 11:42 ص",
+  "readAt": "2026-12-14T11:53:15",
+  "readAtLabel": "14 ديسمبر 2026 — 11:53 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -114,8 +114,8 @@
       "room": "creative",
       "senior": false,
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "editor",
