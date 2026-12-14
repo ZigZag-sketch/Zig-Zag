@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T10:14:09",
-  "readAtLabel": "14 ديسمبر 2026 — 10:14 ص",
+  "readAt": "2026-12-14T10:19:32",
+  "readAtLabel": "14 ديسمبر 2026 — 10:19 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -70,8 +70,8 @@
       "room": "hr",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "maarib-short",
@@ -158,8 +158,8 @@
       "room": "social",
       "senior": false,
       "task": "YouTube performance monitored every three hours",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "three_d",
