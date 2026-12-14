@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T19:42:52",
-  "readAtLabel": "14 ديسمبر 2026 — 7:42 م",
+  "readAt": "2026-12-14T19:55:37",
+  "readAtLabel": "14 ديسمبر 2026 — 7:55 م",
   "depts": [
     {
       "id": "d-admin",
@@ -103,8 +103,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "writer",
@@ -173,6 +173,17 @@
       "status": "واقف"
     },
     {
+      "id": "fbpage",
+      "name": "وكيل صفحة فيسبوك",
+      "title": "ريلز الصفحة",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -226,17 +237,6 @@
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "fbpage",
-      "name": "وكيل صفحة فيسبوك",
-      "title": "ريلز الصفحة",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "idle",
-      "status": "مستني قرار"
     },
     {
       "id": "scout",
