@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T23:21:44",
-  "readAtLabel": "14 ديسمبر 2026 — 11:21 م",
+  "readAt": "2026-12-14T23:27:04",
+  "readAtLabel": "14 ديسمبر 2026 — 11:27 م",
   "depts": [
     {
       "id": "d-admin",
@@ -135,17 +135,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "YouTube performance monitored every three hours",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -155,6 +144,17 @@
       "task": "Instagram + Meta business account for Zig Zag",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "YouTube performance monitored every three hours",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "analyst",
@@ -197,8 +197,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "gm",
