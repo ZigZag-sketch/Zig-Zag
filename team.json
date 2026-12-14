@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T13:17:49",
-  "readAtLabel": "14 ديسمبر 2026 — 1:17 م",
+  "readAt": "2026-12-14T14:02:09",
+  "readAtLabel": "14 ديسمبر 2026 — 2:02 م",
   "depts": [
     {
       "id": "d-admin",
@@ -184,6 +184,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "reelprod",
       "name": "منتج الريلز",
       "title": "ريلز زيج زاج",
@@ -202,17 +213,6 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
       "tone": "off",
       "status": "واقف"
     },
