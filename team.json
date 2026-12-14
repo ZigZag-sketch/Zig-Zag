@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T15:13:31",
-  "readAtLabel": "14 ديسمبر 2026 — 3:13 م",
+  "readAt": "2026-12-14T15:40:56",
+  "readAtLabel": "14 ديسمبر 2026 — 3:40 م",
   "depts": [
     {
       "id": "d-admin",
@@ -159,7 +159,7 @@
       "senior": false,
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "status": "مستني قرار"
     },
     {
       "id": "three_d",
