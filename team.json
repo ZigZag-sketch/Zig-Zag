@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T22:59:47",
-  "readAtLabel": "14 ديسمبر 2026 — 10:59 م",
+  "readAt": "2026-12-14T23:10:44",
+  "readAtLabel": "14 ديسمبر 2026 — 11:10 م",
   "depts": [
     {
       "id": "d-admin",
@@ -54,8 +54,8 @@
       "room": "hr",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "agent-e0633c",
@@ -65,8 +65,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "hegra",
@@ -87,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "maarib-short",
@@ -157,15 +157,15 @@
       "status": "مستني قرار"
     },
     {
-      "id": "three_d",
-      "name": "خبير ٣D",
-      "title": "المقر ثلاثي الأبعاد",
-      "deptId": "d-prod",
-      "room": "creative",
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
       "senior": false,
-      "task": "المقر ثلاثي الأبعاد",
-      "tone": "off",
-      "status": "واقف"
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "zig-zag-combined",
@@ -179,6 +179,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "three_d",
+      "name": "خبير ٣D",
+      "title": "المقر ثلاثي الأبعاد",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "المقر ثلاثي الأبعاد",
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
       "id": "gm",
       "name": "المدير العام",
       "title": "إدارة الفريق والقرارات",
@@ -188,17 +199,6 @@
       "task": "إدارة الفريق والقرارات",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "niche",
@@ -234,6 +234,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "agent-426bf5",
+      "name": "غلاف وأفاتار زيج زاج على يوتيوب",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "agent-fa150f",
       "name": "نشر تيتي نفر ١ الضهر",
       "title": "وكيل",
@@ -241,8 +252,8 @@
       "room": "hr",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     }
   ]
 }
