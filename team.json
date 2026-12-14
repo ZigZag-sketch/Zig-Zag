@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T08:13:08",
-  "readAtLabel": "14 ديسمبر 2026 — 8:13 ص",
+  "readAt": "2026-12-14T08:18:33",
+  "readAtLabel": "14 ديسمبر 2026 — 8:18 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -35,29 +35,10 @@
       "title": "شورتس وثيقة صفر",
       "deptId": "d-prod",
       "room": "creative",
-      "openWork": "مفيش شغل مفتوح",
       "senior": false,
-      "task": "You are the Shorts producer for the YouTube channel وثيقة صفر, a standing role in Z Media",
+      "task": "شورتس وثيقة صفر",
       "tone": "off",
-      "status": "واقف",
-      "lastActivity": "2:42 ص",
-      "lastActivityFull": "2026-12-14 02:42",
-      "ageMinutes": 330
-    },
-    {
-      "id": "re87f12a",
-      "name": "شورتس الأخبار الأثرية — وثيقة صفر",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "openWork": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "مستني قرار",
-      "lastActivity": "7:05 ص",
-      "lastActivityFull": "2026-12-14 07:05",
-      "ageMinutes": 68
+      "status": "واقف"
     },
     {
       "id": "seniordir",
@@ -65,104 +46,54 @@
       "title": "إخراج الريلز",
       "deptId": "d-prod",
       "room": "creative",
-      "openWork": "مفيش شغل مفتوح",
       "senior": false,
-      "task": "You are a senior reels director, brought in because the existing designer's work was rejected by the owner",
-      "tone": "live",
-      "status": "شغال دلوقتي",
-      "lastActivity": "8:13 ص",
-      "lastActivityFull": "2026-12-14 08:13",
-      "ageMinutes": 0
+      "task": "إخراج الريلز",
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
-      "id": "gkjgsqs6",
+      "id": "arch-shorts",
+      "name": "شورتس الأخبار الأثرية — وثيقة صفر",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
+      "id": "animal-gfx",
       "name": "جرافيك ديزاينر — ريلز الحيوانات",
       "title": "وكيل",
       "deptId": "d-dev",
       "room": "hr",
-      "openWork": "مفيش شغل مفتوح",
       "senior": false,
-      "task": "You are the graphic designer for the user's animal reels — the Egyptians Kennels content",
+      "task": "وكيل",
       "tone": "off",
-      "status": "واقف",
-      "lastActivity": "3:44 ص",
-      "lastActivityFull": "2026-12-14 03:44",
-      "ageMinutes": 268
+      "status": "واقف"
     },
     {
-      "id": "cg964mjc",
+      "id": "maarib-short",
       "name": "شورت سد مأرب — واحد",
       "title": "وكيل",
       "deptId": "d-dev",
       "room": "hr",
-      "openWork": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
       "senior": false,
       "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
       "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "3:00 ص",
-      "lastActivityFull": "2026-12-14 03:00",
-      "ageMinutes": 313
+      "status": "عنده شغل مفتوح"
     },
     {
-      "id": "r6f8d0jw",
+      "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
       "deptId": "d-dev",
       "room": "hr",
-      "openWork": "مفيش شغل مفتوح",
       "senior": false,
-      "task": "You are the editorial director and the quality gate for everything this operation produces",
-      "tone": "off",
-      "status": "واقف",
-      "lastActivity": "7:31 ص",
-      "lastActivityFull": "2026-12-14 07:31",
-      "ageMinutes": 41
-    },
-    {
-      "id": "sudan",
-      "name": "منتج أهرامات السودان",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "openWork": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "senior": false,
-      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "7:41 ص",
-      "lastActivityFull": "2026-12-14 07:41",
-      "ageMinutes": 31
-    },
-    {
-      "id": "editor",
-      "name": "المونتير",
-      "title": "مونتاج الريلز",
-      "deptId": "d-prod",
-      "room": "creative",
-      "openWork": "مفيش شغل مفتوح",
-      "senior": false,
-      "task": "You are the fast reels editor for the Facebook account \"Zig Zag\", a standing role in Z Media",
-      "tone": "off",
-      "status": "واقف",
-      "lastActivity": "2:46 ص",
-      "lastActivityFull": "2026-12-14 02:46",
-      "ageMinutes": 326
-    },
-    {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "openWork": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "4:25 ص",
-      "lastActivityFull": "2026-12-14 04:25",
-      "ageMinutes": 227
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "writer",
@@ -170,14 +101,43 @@
       "title": "سكريبتات Зиг Заг",
       "deptId": "d-prod",
       "room": "creative",
-      "openWork": "دفعة ريلز Зиг Заг اليومية ٧م — عرض وموافقته",
       "senior": false,
       "task": "دفعة ريلز Зиг Заг اليومية ٧م — عرض وموافقته",
       "tone": "live",
-      "status": "شغال دلوقتي",
-      "lastActivity": "8:13 ص",
-      "lastActivityFull": "2026-12-14 08:13",
-      "ageMinutes": 0
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "sudan",
+      "name": "منتج أهرامات السودان",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "editor",
+      "name": "المونتير",
+      "title": "مونتاج الريلز",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "مونتاج الريلز",
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "three_d",
@@ -185,14 +145,10 @@
       "title": "المقر ثلاثي الأبعاد",
       "deptId": "d-prod",
       "room": "creative",
-      "openWork": "مفيش شغل مفتوح",
       "senior": false,
-      "task": "The user has a 3D interactive virtual office for his company Z Media, delivered as a private File page",
+      "task": "المقر ثلاثي الأبعاد",
       "tone": "off",
-      "status": "واقف",
-      "lastActivity": "2:19 ص",
-      "lastActivityFull": "2026-12-14 02:19",
-      "ageMinutes": 354
+      "status": "واقف"
     },
     {
       "id": "watch",
@@ -200,14 +156,10 @@
       "title": "يوتيوب وفيسبوك",
       "deptId": "d-pub",
       "room": "social",
-      "openWork": "YouTube performance monitored every three hours",
       "senior": false,
       "task": "YouTube performance monitored every three hours",
       "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "8:02 ص",
-      "lastActivityFull": "2026-12-14 08:02",
-      "ageMinutes": 11
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "zigacct",
@@ -215,14 +167,10 @@
       "title": "إدارة الحساب",
       "deptId": "d-pub",
       "room": "social",
-      "openWork": "Instagram + Meta business account for Zig Zag",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
       "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "3:15 ص",
-      "lastActivityFull": "2026-12-14 03:15",
-      "ageMinutes": 297
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "reelprod",
@@ -230,29 +178,21 @@
       "title": "ريلز Зиг Заг",
       "deptId": "d-prod",
       "room": "creative",
-      "openWork": "دفعة ريلز Зиг Заг اليومية ٧م — عرض وموافقته",
       "senior": false,
       "task": "دفعة ريلز Зиг Заг اليومية ٧م — عرض وموافقته",
       "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "12:43 ص",
-      "lastActivityFull": "2026-12-14 00:43",
-      "ageMinutes": 449
+      "status": "عنده شغل مفتوح"
     },
     {
-      "id": "5hnr8w8k",
+      "id": "animal-research",
       "name": "بحث ريلز الحيوانات",
       "title": "وكيل",
       "deptId": "d-dev",
       "room": "hr",
-      "openWork": "مفيش شغل مفتوح",
       "senior": false,
-      "task": "The owner's request, in his words: go and watch the animal videos that already exist, the ones that carry info",
-      "tone": "live",
-      "status": "شغال دلوقتي",
-      "lastActivity": "8:10 ص",
-      "lastActivityFull": "2026-12-14 08:10",
-      "ageMinutes": 3
+      "task": "وكيل",
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "analyst",
@@ -260,14 +200,10 @@
       "title": "أرقام القناة والمنصات",
       "deptId": "d-dev",
       "room": "hr",
-      "openWork": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "senior": false,
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "2:06 ص",
-      "lastActivityFull": "2026-12-14 02:06",
-      "ageMinutes": 366
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "niche",
@@ -275,29 +211,10 @@
       "title": "اختيار النيتش",
       "deptId": "d-dev",
       "room": "hr",
-      "openWork": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "senior": false,
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "2:09 ص",
-      "lastActivityFull": "2026-12-14 02:09",
-      "ageMinutes": 363
-    },
-    {
-      "id": "logger",
-      "name": "مسجل النشاط",
-      "title": "Command Center",
-      "deptId": "d-dev",
-      "room": "hr",
-      "openWork": "Activity Command Center dashboard live, with continuous logging",
-      "senior": false,
-      "task": "Activity Command Center dashboard live, with continuous logging",
-      "tone": "recent",
-      "status": "خلّص",
-      "lastActivity": "8:03 ص",
-      "lastActivityFull": "2026-12-14 08:03",
-      "ageMinutes": 9
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "gm",
@@ -305,14 +222,10 @@
       "title": "إدارة الفريق والقرارات",
       "deptId": "d-admin",
       "room": "gm",
-      "openWork": "مفيش شغل مفتوح",
       "senior": true,
-      "task": "You are the General Manager of the user's Z Media operation",
+      "task": "إدارة الفريق والقرارات",
       "tone": "off",
-      "status": "واقف",
-      "lastActivity": "5:55 ص",
-      "lastActivityFull": "2026-12-14 05:55",
-      "ageMinutes": 137
+      "status": "واقف"
     },
     {
       "id": "fbpage",
@@ -320,14 +233,10 @@
       "title": "ريلز الصفحة",
       "deptId": "d-pub",
       "room": "social",
-      "openWork": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "senior": false,
       "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "tone": "idle",
-      "status": "مستني قرار",
-      "lastActivity": "3:11 ص",
-      "lastActivityFull": "2026-12-14 03:11",
-      "ageMinutes": 302
+      "status": "مستني قرار"
     },
     {
       "id": "scout",
@@ -335,14 +244,10 @@
       "title": "رصد التريند اليومي",
       "deptId": "d-pub",
       "room": "social",
-      "openWork": "تريند يومي لـ Зиг Заг: اللي فرقع نعمله نسختنا نفس اليوم",
       "senior": false,
       "task": "تريند يومي لـ Зиг Заг: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "idle",
-      "status": "مستني قرار",
-      "lastActivity": "8:12 ص",
-      "lastActivityFull": "2026-12-14 08:12",
-      "ageMinutes": 0
+      "status": "مستني قرار"
     },
     {
       "id": "ytchan",
@@ -350,29 +255,10 @@
       "title": "قناة Zig Zag على يوتيوب",
       "deptId": "d-pub",
       "room": "social",
-      "openWork": "قناة يوتيوب جديدة Zig Zag",
       "senior": false,
       "task": "قناة يوتيوب جديدة Zig Zag",
       "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "6:11 م",
-      "lastActivityFull": "2026-12-13 18:11",
-      "ageMinutes": 841
-    },
-    {
-      "id": "hr",
-      "name": "الموارد البشرية",
-      "title": "توظيف وتقييم التيم",
-      "deptId": "d-dev",
-      "room": "hr",
-      "openWork": "مفيش شغل مفتوح",
-      "senior": false,
-      "task": "You are the HR department of Z Media, the owner's virtual company",
-      "tone": "off",
-      "status": "واقف",
-      "lastActivity": "2:35 م",
-      "lastActivityFull": "2026-12-13 14:35",
-      "ageMinutes": 1057
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "pets",
@@ -380,44 +266,10 @@
       "title": "ريلز الحيوانات",
       "deptId": "d-prod",
       "room": "creative",
-      "openWork": "Animated motion-graphics pet reels for the Egyptians Kennels account",
       "senior": false,
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
       "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "10:13 ص",
-      "lastActivityFull": "2026-12-13 10:13",
-      "ageMinutes": 1319
-    },
-    {
-      "id": "i2i",
-      "name": "وكيل الإنستنكت",
-      "title": "التنسيق بين الإنستنكت",
-      "deptId": "d-admin",
-      "room": "gm",
-      "openWork": "مفيش شغل مفتوح",
-      "senior": false,
-      "task": "Follow your persistent platform task assignment for your user’s Instinct-to-Instinct conversations.",
-      "tone": "off",
-      "status": "مفيش نشاط مسجل",
-      "lastActivity": "—",
-      "lastActivityFull": "",
-      "ageMinutes": null
-    },
-    {
-      "id": "proactive",
-      "name": "وكيل القيمة الاستباقية",
-      "title": "قيمة استباقية",
-      "deptId": "d-admin",
-      "room": "gm",
-      "openWork": "مفيش شغل مفتوح",
-      "senior": false,
-      "task": "Read and follow the proactive-value-creation platform skill as your standing assignment.",
-      "tone": "live",
-      "status": "شغال دلوقتي",
-      "lastActivity": "8:08 ص",
-      "lastActivityFull": "2026-12-14 08:08",
-      "ageMinutes": 5
+      "status": "عنده شغل مفتوح"
     }
   ]
 }
