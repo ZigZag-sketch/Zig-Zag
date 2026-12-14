@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T18:09:23",
-  "readAtLabel": "14 ديسمبر 2026 — 6:09 م",
+  "readAt": "2026-12-14T18:15:50",
+  "readAtLabel": "14 ديسمبر 2026 — 6:15 م",
   "depts": [
     {
       "id": "d-admin",
@@ -103,8 +103,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "writer",
@@ -191,8 +191,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "reelprod",
@@ -257,17 +257,6 @@
       "room": "creative",
       "senior": false,
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "ytchan",
-      "name": "وكيل القناة",
-      "title": "قناة Zig Zag على يوتيوب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "قناة يوتيوب جديدة Zig Zag",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     }
