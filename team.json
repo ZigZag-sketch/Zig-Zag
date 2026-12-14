@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T03:09:40",
-  "readAtLabel": "14 ديسمبر 2026 — 3:09 ص",
+  "readAt": "2026-12-14T03:15:09",
+  "readAtLabel": "14 ديسمبر 2026 — 3:15 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -42,7 +42,7 @@
       "status": "واقف",
       "lastActivity": "2:42 ص",
       "lastActivityFull": "2026-12-14 02:42",
-      "ageMinutes": 26
+      "ageMinutes": 32
     },
     {
       "id": "seniordir",
@@ -57,7 +57,7 @@
       "status": "واقف",
       "lastActivity": "2:45 ص",
       "lastActivityFull": "2026-12-14 02:45",
-      "ageMinutes": 23
+      "ageMinutes": 29
     },
     {
       "id": "gkjgsqs6",
@@ -72,7 +72,7 @@
       "status": "واقف",
       "lastActivity": "1:41 ص",
       "lastActivityFull": "2026-12-14 01:41",
-      "ageMinutes": 88
+      "ageMinutes": 93
     },
     {
       "id": "cg964mjc",
@@ -83,11 +83,11 @@
       "openWork": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
       "senior": false,
       "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
-      "tone": "recent",
-      "status": "خلّص",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح",
       "lastActivity": "3:00 ص",
       "lastActivityFull": "2026-12-14 03:00",
-      "ageMinutes": 9
+      "ageMinutes": 15
     },
     {
       "id": "re87f12a",
@@ -98,11 +98,11 @@
       "openWork": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "live",
-      "status": "شغال دلوقتي",
+      "tone": "recent",
+      "status": "خلّص",
       "lastActivity": "3:06 ص",
       "lastActivityFull": "2026-12-14 03:06",
-      "ageMinutes": 3
+      "ageMinutes": 9
     },
     {
       "id": "editor",
@@ -117,7 +117,7 @@
       "status": "واقف",
       "lastActivity": "2:46 ص",
       "lastActivityFull": "2026-12-14 02:46",
-      "ageMinutes": 23
+      "ageMinutes": 28
     },
     {
       "id": "r6f8d0jw",
@@ -128,11 +128,11 @@
       "openWork": "مفيش شغل مفتوح",
       "senior": false,
       "task": "You are the editorial director and the quality gate for everything this operation produces",
-      "tone": "recent",
-      "status": "خلّص",
+      "tone": "off",
+      "status": "واقف",
       "lastActivity": "2:59 ص",
       "lastActivityFull": "2026-12-14 02:59",
-      "ageMinutes": 9
+      "ageMinutes": 15
     },
     {
       "id": "sudan",
@@ -143,11 +143,11 @@
       "openWork": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "senior": false,
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "live",
-      "status": "شغال دلوقتي",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح",
       "lastActivity": "3:03 ص",
       "lastActivityFull": "2026-12-14 03:03",
-      "ageMinutes": 6
+      "ageMinutes": 11
     },
     {
       "id": "three_d",
@@ -162,7 +162,7 @@
       "status": "واقف",
       "lastActivity": "2:19 ص",
       "lastActivityFull": "2026-12-14 02:19",
-      "ageMinutes": 50
+      "ageMinutes": 56
     },
     {
       "id": "writer",
@@ -177,7 +177,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:20 ص",
       "lastActivityFull": "2026-12-14 02:20",
-      "ageMinutes": 48
+      "ageMinutes": 54
     },
     {
       "id": "watch",
@@ -192,7 +192,22 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:57 ص",
       "lastActivityFull": "2026-12-14 02:57",
-      "ageMinutes": 11
+      "ageMinutes": 17
+    },
+    {
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
+      "openWork": "Instagram + Meta business account for Zig Zag",
+      "senior": false,
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي",
+      "lastActivity": "3:15 ص",
+      "lastActivityFull": "2026-12-14 03:15",
+      "ageMinutes": 0
     },
     {
       "id": "reelprod",
@@ -207,7 +222,7 @@
       "status": "مستني قرار",
       "lastActivity": "12:43 ص",
       "lastActivityFull": "2026-12-14 00:43",
-      "ageMinutes": 145
+      "ageMinutes": 151
     },
     {
       "id": "analyst",
@@ -222,7 +237,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:06 ص",
       "lastActivityFull": "2026-12-14 02:06",
-      "ageMinutes": 63
+      "ageMinutes": 69
     },
     {
       "id": "niche",
@@ -237,7 +252,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:09 ص",
       "lastActivityFull": "2026-12-14 02:09",
-      "ageMinutes": 59
+      "ageMinutes": 65
     },
     {
       "id": "5hnr8w8k",
@@ -252,22 +267,22 @@
       "status": "واقف",
       "lastActivity": "1:50 ص",
       "lastActivityFull": "2026-12-14 01:50",
-      "ageMinutes": 78
+      "ageMinutes": 84
     },
     {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
+      "id": "fbpage",
+      "name": "وكيل صفحة فيسبوك",
+      "title": "ريلز الصفحة",
       "deptId": "d-pub",
       "room": "social",
-      "openWork": "Instagram + Meta business account for Zig Zag",
+      "openWork": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح",
-      "lastActivity": "2:22 ص",
-      "lastActivityFull": "2026-12-14 02:22",
-      "ageMinutes": 47
+      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
+      "tone": "live",
+      "status": "شغال دلوقتي",
+      "lastActivity": "3:11 ص",
+      "lastActivityFull": "2026-12-14 03:11",
+      "ageMinutes": 4
     },
     {
       "id": "gm",
@@ -282,7 +297,7 @@
       "status": "واقف",
       "lastActivity": "2:26 ص",
       "lastActivityFull": "2026-12-14 02:26",
-      "ageMinutes": 42
+      "ageMinutes": 48
     },
     {
       "id": "scout",
@@ -297,22 +312,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:10 ص",
       "lastActivityFull": "2026-12-14 02:10",
-      "ageMinutes": 58
-    },
-    {
-      "id": "fbpage",
-      "name": "وكيل صفحة فيسبوك",
-      "title": "ريلز الصفحة",
-      "deptId": "d-pub",
-      "room": "social",
-      "openWork": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "live",
-      "status": "شغال دلوقتي",
-      "lastActivity": "3:07 ص",
-      "lastActivityFull": "2026-12-14 03:07",
-      "ageMinutes": 2
+      "ageMinutes": 64
     },
     {
       "id": "ytchan",
@@ -327,7 +327,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "6:11 م",
       "lastActivityFull": "2026-12-13 18:11",
-      "ageMinutes": 537
+      "ageMinutes": 543
     },
     {
       "id": "hr",
@@ -342,7 +342,7 @@
       "status": "واقف",
       "lastActivity": "2:35 م",
       "lastActivityFull": "2026-12-13 14:35",
-      "ageMinutes": 753
+      "ageMinutes": 759
     },
     {
       "id": "logger",
@@ -357,7 +357,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:01 م",
       "lastActivityFull": "2026-12-13 22:01",
-      "ageMinutes": 308
+      "ageMinutes": 313
     },
     {
       "id": "hegra",
@@ -372,7 +372,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "11:20 ص",
       "lastActivityFull": "2026-12-13 11:20",
-      "ageMinutes": 949
+      "ageMinutes": 954
     },
     {
       "id": "pets",
@@ -387,7 +387,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:13 ص",
       "lastActivityFull": "2026-12-13 10:13",
-      "ageMinutes": 1016
+      "ageMinutes": 1021
     },
     {
       "id": "i2i",
@@ -417,7 +417,7 @@
       "status": "واقف",
       "lastActivity": "1:24 ص",
       "lastActivityFull": "2026-12-14 01:24",
-      "ageMinutes": 105
+      "ageMinutes": 110
     }
   ]
 }
