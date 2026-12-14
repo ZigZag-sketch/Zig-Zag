@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T10:03:13",
-  "readAtLabel": "14 ديسمبر 2026 — 10:03 ص",
+  "readAt": "2026-12-14T10:14:09",
+  "readAtLabel": "14 ديسمبر 2026 — 10:14 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -71,7 +71,7 @@
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "idle",
-      "status": "مستني قرار"
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "maarib-short",
@@ -92,8 +92,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "writer",
@@ -158,8 +158,8 @@
       "room": "social",
       "senior": false,
       "task": "YouTube performance monitored every three hours",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "three_d",
@@ -180,8 +180,8 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "reelprod",
@@ -224,8 +224,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "fbpage",
@@ -250,17 +250,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "ytchan",
-      "name": "وكيل القناة",
-      "title": "قناة Zig Zag على يوتيوب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "قناة يوتيوب جديدة Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "pets",
       "name": "منتج ريلز الحيوانات",
       "title": "ريلز الحيوانات",
@@ -268,6 +257,17 @@
       "room": "creative",
       "senior": false,
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "ytchan",
+      "name": "وكيل القناة",
+      "title": "قناة Zig Zag على يوتيوب",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "قناة يوتيوب جديدة Zig Zag",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     }
