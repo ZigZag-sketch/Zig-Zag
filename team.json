@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T19:55:37",
-  "readAtLabel": "14 ديسمبر 2026 — 7:55 م",
+  "readAt": "2026-12-14T20:01:58",
+  "readAtLabel": "14 ديسمبر 2026 — 8:01 م",
   "depts": [
     {
       "id": "d-admin",
@@ -162,17 +162,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "three_d",
-      "name": "خبير ٣D",
-      "title": "المقر ثلاثي الأبعاد",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "المقر ثلاثي الأبعاد",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "fbpage",
       "name": "وكيل صفحة فيسبوك",
       "title": "ريلز الصفحة",
@@ -182,6 +171,17 @@
       "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "three_d",
+      "name": "خبير ٣D",
+      "title": "المقر ثلاثي الأبعاد",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "المقر ثلاثي الأبعاد",
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "zigacct",
@@ -202,8 +202,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "reelprod",
