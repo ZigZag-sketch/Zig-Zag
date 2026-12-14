@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T00:33:00",
-  "readAtLabel": "15 ديسمبر 2026 — 12:33 ص",
+  "readAt": "2026-12-15T00:38:25",
+  "readAtLabel": "15 ديسمبر 2026 — 12:38 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -47,6 +47,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "scout",
       "name": "السكاوت",
       "title": "رصد التريند اليومي",
@@ -58,6 +69,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "zig-zag",
+      "name": "شورت السينما — Zig Zag",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
@@ -65,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "gm",
@@ -199,17 +221,6 @@
       "task": "شورتس وثيقة صفر",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "sudan",
