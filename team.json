@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T23:38:05",
-  "readAtLabel": "14 ديسمبر 2026 — 11:38 م",
+  "readAt": "2026-12-14T23:49:04",
+  "readAtLabel": "14 ديسمبر 2026 — 11:49 م",
   "depts": [
     {
       "id": "d-admin",
@@ -69,17 +69,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
@@ -87,8 +76,19 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "maarib-short",
@@ -109,8 +109,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "fbpage",
@@ -124,17 +124,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "sudan",
-      "name": "منتج أهرامات السودان",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -144,6 +133,17 @@
       "task": "Instagram + Meta business account for Zig Zag",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "sudan",
+      "name": "منتج أهرامات السودان",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "watch",
@@ -197,8 +197,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "gm",
@@ -230,8 +230,8 @@
       "room": "social",
       "senior": false,
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "pets",
