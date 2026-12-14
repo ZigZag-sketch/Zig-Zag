@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T00:38:25",
-  "readAtLabel": "15 ديسمبر 2026 — 12:38 ص",
+  "readAt": "2026-12-15T00:43:46",
+  "readAtLabel": "15 ديسمبر 2026 — 12:43 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,17 +36,6 @@
   ],
   "people": [
     {
-      "id": "zig-zag",
-      "name": "شورت كورة مصري — Zig Zag",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -58,6 +47,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "zig-zag",
+      "name": "شورت كورة مصري — Zig Zag",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "scout",
       "name": "السكاوت",
       "title": "رصد التريند اليومي",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "zig-zag",
@@ -89,6 +89,17 @@
       "task": "وكيل",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "gm",
@@ -230,17 +241,6 @@
       "room": "creative",
       "senior": false,
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
