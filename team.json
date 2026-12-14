@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T09:32:19",
-  "readAtLabel": "14 ديسمبر 2026 — 9:32 ص",
+  "readAt": "2026-12-14T09:41:15",
+  "readAtLabel": "14 ديسمبر 2026 — 9:41 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -59,8 +59,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "arch-shorts",
@@ -81,8 +81,8 @@
       "room": "hr",
       "senior": false,
       "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "editor-gate",
