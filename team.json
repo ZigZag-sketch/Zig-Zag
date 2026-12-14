@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T16:47:10",
-  "readAtLabel": "14 ديسمبر 2026 — 4:47 م",
+  "readAt": "2026-12-14T17:03:54",
+  "readAtLabel": "14 ديسمبر 2026 — 5:03 م",
   "depts": [
     {
       "id": "d-admin",
@@ -85,17 +85,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "hegra",
       "name": "منتج حلقة الحِجر",
       "title": "إنتاج الحلقات",
@@ -105,6 +94,17 @@
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "writer",
