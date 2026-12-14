@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T00:05:31",
-  "readAtLabel": "15 ديسمبر 2026 — 12:05 ص",
+  "readAt": "2026-12-15T00:10:58",
+  "readAtLabel": "15 ديسمبر 2026 — 12:10 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,6 +36,17 @@
   ],
   "people": [
     {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "agent-426bf5",
       "name": "غلاف وأفاتار زيج زاج على يوتيوب",
       "title": "وكيل",
@@ -43,8 +54,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "agent-fa150f",
@@ -142,8 +153,8 @@
       "room": "social",
       "senior": false,
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "analyst",
@@ -179,17 +190,6 @@
       "status": "واقف"
     },
     {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -197,8 +197,8 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "sudan",
