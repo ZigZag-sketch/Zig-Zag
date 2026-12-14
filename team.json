@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T16:30:23",
-  "readAtLabel": "14 ديسمبر 2026 — 4:30 م",
+  "readAt": "2026-12-14T16:35:57",
+  "readAtLabel": "14 ديسمبر 2026 — 4:35 م",
   "depts": [
     {
       "id": "d-admin",
@@ -92,19 +92,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "writer",
-      "name": "الكاتب",
-      "title": "سكريبتات زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "hegra",
@@ -116,6 +105,17 @@
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "writer",
+      "name": "الكاتب",
+      "title": "سكريبتات زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "sudan",
