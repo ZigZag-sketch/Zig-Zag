@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T01:06:00",
-  "readAtLabel": "15 ديسمبر 2026 — 1:06 ص",
+  "readAt": "2026-12-15T01:22:07",
+  "readAtLabel": "15 ديسمبر 2026 — 1:22 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,17 +36,6 @@
   ],
   "people": [
     {
-      "id": "zig-zag",
-      "name": "شورت كورة مصري — Zig Zag",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -59,14 +48,36 @@
     },
     {
       "id": "zig-zag",
+      "name": "شورت كورة مصري — Zig Zag",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "zig-zag",
       "name": "شورت السينما — Zig Zag",
       "title": "وكيل",
       "deptId": "d-team",
       "room": "hr",
       "senior": false,
       "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "شورتس وثيقة صفر",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "scout",
@@ -80,6 +91,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "agent-426bf5",
+      "name": "غلاف وأفاتار زيج زاج على يوتيوب",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "agent-fa150f",
       "name": "نشر تيتي نفر ١ الضهر",
       "title": "وكيل",
@@ -87,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "editor-gate",
@@ -120,17 +142,6 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "agent-426bf5",
-      "name": "غلاف وأفاتار زيج زاج على يوتيوب",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
       "tone": "off",
       "status": "واقف"
     },
@@ -221,17 +232,6 @@
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "شورتس وثيقة صفر",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "sudan",
