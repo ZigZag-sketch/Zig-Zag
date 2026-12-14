@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T23:10:44",
-  "readAtLabel": "14 ديسمبر 2026 — 11:10 م",
+  "readAt": "2026-12-14T23:21:44",
+  "readAtLabel": "14 ديسمبر 2026 — 11:21 م",
   "depts": [
     {
       "id": "d-admin",
@@ -102,6 +102,17 @@
       "status": "مستني قرار"
     },
     {
+      "id": "fbpage",
+      "name": "وكيل صفحة فيسبوك",
+      "title": "ريلز الصفحة",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "writer",
       "name": "الكاتب",
       "title": "سكريبتات زيج زاج",
@@ -135,15 +146,15 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "fbpage",
-      "name": "وكيل صفحة فيسبوك",
-      "title": "ريلز الصفحة",
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
       "deptId": "d-pub",
       "room": "social",
       "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "idle",
-      "status": "مستني قرار"
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "analyst",
@@ -157,17 +168,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "zig-zag-combined",
       "name": "Zig Zag combined logo designs",
       "title": "وكيل",
@@ -175,8 +175,8 @@
       "room": "hr",
       "senior": false,
       "task": "لوجو زيج زاج مدمج: إنجليزي فوق وعربي تحت، بعدة ألوان",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "three_d",
@@ -188,6 +188,17 @@
       "task": "المقر ثلاثي الأبعاد",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "agent-426bf5",
+      "name": "غلاف وأفاتار زيج زاج على يوتيوب",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "gm",
@@ -232,17 +243,6 @@
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "agent-426bf5",
-      "name": "غلاف وأفاتار زيج زاج على يوتيوب",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
     },
     {
       "id": "agent-fa150f",
