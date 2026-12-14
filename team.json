@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T12:53:40",
-  "readAtLabel": "14 ديسمبر 2026 — 12:53 م",
+  "readAt": "2026-12-14T13:06:14",
+  "readAtLabel": "14 ديسمبر 2026 — 1:06 م",
   "depts": [
     {
       "id": "d-admin",
@@ -92,8 +92,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "writer",
@@ -140,17 +140,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "analyst",
-      "name": "الأناليست",
-      "title": "أرقام القناة والمنصات",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "watch",
       "name": "وكيل المتابعة",
       "title": "يوتيوب وفيسبوك",
@@ -158,6 +147,17 @@
       "room": "social",
       "senior": false,
       "task": "YouTube performance monitored every three hours",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "analyst",
+      "name": "الأناليست",
+      "title": "أرقام القناة والمنصات",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
