@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T22:13:00",
-  "readAtLabel": "14 ديسمبر 2026 — 10:13 م",
+  "readAt": "2026-12-14T22:19:33",
+  "readAtLabel": "14 ديسمبر 2026 — 10:19 م",
   "depts": [
     {
       "id": "d-admin",
@@ -37,8 +37,8 @@
       "room": "creative",
       "senior": false,
       "task": "شورتس وثيقة صفر",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "seniordir",
@@ -96,17 +96,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "maarib-short",
-      "name": "شورت سد مأرب — واحد",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
@@ -114,6 +103,17 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "maarib-short",
+      "name": "شورت سد مأرب — واحد",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -147,8 +147,8 @@
       "room": "social",
       "senior": false,
       "task": "YouTube performance monitored every three hours",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "editor",
@@ -202,8 +202,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "zigacct",
