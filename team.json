@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T23:49:04",
-  "readAtLabel": "14 ديسمبر 2026 — 11:49 م",
+  "readAt": "2026-12-14T23:54:27",
+  "readAtLabel": "14 ديسمبر 2026 — 11:54 م",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "hegra",
@@ -87,8 +87,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "maarib-short",
@@ -197,8 +197,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "gm",
@@ -212,17 +212,6 @@
       "status": "واقف"
     },
     {
-      "id": "niche",
-      "name": "وكيل النيتش",
-      "title": "اختيار النيتش",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "scout",
       "name": "السكاوت",
       "title": "رصد التريند اليومي",
@@ -230,6 +219,17 @@
       "room": "social",
       "senior": false,
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "niche",
+      "name": "وكيل النيتش",
+      "title": "اختيار النيتش",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
