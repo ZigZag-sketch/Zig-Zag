@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T20:14:35",
-  "readAtLabel": "14 ديسمبر 2026 — 8:14 م",
+  "readAt": "2026-12-14T20:21:08",
+  "readAtLabel": "14 ديسمبر 2026 — 8:21 م",
   "depts": [
     {
       "id": "d-admin",
@@ -158,8 +158,8 @@
       "room": "social",
       "senior": false,
       "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "analyst",
