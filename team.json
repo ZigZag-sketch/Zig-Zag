@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T01:22:07",
-  "readAtLabel": "15 ديسمبر 2026 — 1:22 ص",
+  "readAt": "2026-12-15T01:27:43",
+  "readAtLabel": "15 ديسمبر 2026 — 1:27 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -48,25 +48,25 @@
     },
     {
       "id": "zig-zag",
-      "name": "شورت كورة مصري — Zig Zag",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
-      "id": "zig-zag",
       "name": "شورت السينما — Zig Zag",
       "title": "وكيل",
       "deptId": "d-team",
       "room": "hr",
       "senior": false,
       "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
+      "id": "zig-zag",
+      "name": "شورت كورة مصري — Zig Zag",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "shorts",
