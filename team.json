@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T00:49:19",
-  "readAtLabel": "15 ديسمبر 2026 — 12:49 ص",
+  "readAt": "2026-12-15T00:54:51",
+  "readAtLabel": "15 ديسمبر 2026 — 12:54 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,17 +36,6 @@
   ],
   "people": [
     {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
       "id": "zig-zag",
       "name": "شورت كورة مصري — Zig Zag",
       "title": "وكيل",
@@ -56,6 +45,17 @@
       "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "zig-zag",
@@ -98,8 +98,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "gm",
