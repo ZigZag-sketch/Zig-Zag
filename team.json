@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T00:27:25",
-  "readAtLabel": "15 ديسمبر 2026 — 12:27 ص",
+  "readAt": "2026-12-15T00:33:00",
+  "readAtLabel": "15 ديسمبر 2026 — 12:33 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,6 +43,17 @@
       "room": "hr",
       "senior": false,
       "task": "شورت «يوم كورة مصري»: الزمالك والأهلي لـ Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "scout",
+      "name": "السكاوت",
+      "title": "رصد التريند اليومي",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -153,17 +164,6 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "scout",
-      "name": "السكاوت",
-      "title": "رصد التريند اليومي",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
