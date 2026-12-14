@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T09:08:24",
-  "readAtLabel": "14 ديسمبر 2026 — 9:08 ص",
+  "readAt": "2026-12-14T09:13:45",
+  "readAtLabel": "14 ديسمبر 2026 — 9:13 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -92,8 +92,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "writer",
@@ -103,8 +103,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز Зиг Заг اليومية ٧م — عرض وموافقته",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "sudan",
@@ -129,17 +129,6 @@
       "status": "واقف"
     },
     {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "analyst",
       "name": "الأناليست",
       "title": "أرقام القناة والمنصات",
@@ -149,6 +138,17 @@
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "three_d",
