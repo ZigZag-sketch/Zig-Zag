@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T23:27:04",
-  "readAtLabel": "14 ديسمبر 2026 — 11:27 م",
+  "readAt": "2026-12-14T23:32:33",
+  "readAtLabel": "14 ديسمبر 2026 — 11:32 م",
   "depts": [
     {
       "id": "d-admin",
@@ -102,17 +102,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "fbpage",
-      "name": "وكيل صفحة فيسبوك",
-      "title": "ريلز الصفحة",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "writer",
       "name": "الكاتب",
       "title": "سكريبتات زيج زاج",
@@ -120,8 +109,19 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "fbpage",
+      "name": "وكيل صفحة فيسبوك",
+      "title": "ريلز الصفحة",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "status": "مستني قرار"
     },
     {
       "id": "sudan",
@@ -142,8 +142,8 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "watch",
@@ -174,9 +174,9 @@
       "deptId": "d-team",
       "room": "hr",
       "senior": false,
-      "task": "لوجو زيج زاج مدمج: إنجليزي فوق وعربي تحت، بعدة ألوان",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "task": "وكيل",
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "three_d",
@@ -230,8 +230,8 @@
       "room": "social",
       "senior": false,
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "pets",
