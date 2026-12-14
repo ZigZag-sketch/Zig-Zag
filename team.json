@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T05:55:14",
-  "readAtLabel": "14 ديسمبر 2026 — 5:55 ص",
+  "readAt": "2026-12-14T06:00:52",
+  "readAtLabel": "14 ديسمبر 2026 — 6:00 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -42,7 +42,7 @@
       "status": "واقف",
       "lastActivity": "2:42 ص",
       "lastActivityFull": "2026-12-14 02:42",
-      "ageMinutes": 192
+      "ageMinutes": 198
     },
     {
       "id": "seniordir",
@@ -57,7 +57,7 @@
       "status": "واقف",
       "lastActivity": "2:45 ص",
       "lastActivityFull": "2026-12-14 02:45",
-      "ageMinutes": 189
+      "ageMinutes": 194
     },
     {
       "id": "gkjgsqs6",
@@ -72,7 +72,7 @@
       "status": "واقف",
       "lastActivity": "3:44 ص",
       "lastActivityFull": "2026-12-14 03:44",
-      "ageMinutes": 130
+      "ageMinutes": 136
     },
     {
       "id": "cg964mjc",
@@ -87,7 +87,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:00 ص",
       "lastActivityFull": "2026-12-14 03:00",
-      "ageMinutes": 175
+      "ageMinutes": 180
     },
     {
       "id": "re87f12a",
@@ -102,7 +102,22 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:06 ص",
       "lastActivityFull": "2026-12-14 03:06",
-      "ageMinutes": 169
+      "ageMinutes": 174
+    },
+    {
+      "id": "r6f8d0jw",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "openWork": "مفيش شغل مفتوح",
+      "senior": false,
+      "task": "You are the editorial director and the quality gate for everything this operation produces",
+      "tone": "live",
+      "status": "شغال دلوقتي",
+      "lastActivity": "6:00 ص",
+      "lastActivityFull": "2026-12-14 06:00",
+      "ageMinutes": 0
     },
     {
       "id": "editor",
@@ -117,22 +132,7 @@
       "status": "واقف",
       "lastActivity": "2:46 ص",
       "lastActivityFull": "2026-12-14 02:46",
-      "ageMinutes": 188
-    },
-    {
-      "id": "r6f8d0jw",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "openWork": "مفيش شغل مفتوح",
-      "senior": false,
-      "task": "You are the editorial director and the quality gate for everything this operation produces",
-      "tone": "off",
-      "status": "واقف",
-      "lastActivity": "4:29 ص",
-      "lastActivityFull": "2026-12-14 04:29",
-      "ageMinutes": 85
+      "ageMinutes": 194
     },
     {
       "id": "hegra",
@@ -147,7 +147,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "4:25 ص",
       "lastActivityFull": "2026-12-14 04:25",
-      "ageMinutes": 89
+      "ageMinutes": 94
     },
     {
       "id": "sudan",
@@ -162,7 +162,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "5:33 ص",
       "lastActivityFull": "2026-12-14 05:33",
-      "ageMinutes": 21
+      "ageMinutes": 27
     },
     {
       "id": "three_d",
@@ -177,7 +177,7 @@
       "status": "واقف",
       "lastActivity": "2:19 ص",
       "lastActivityFull": "2026-12-14 02:19",
-      "ageMinutes": 216
+      "ageMinutes": 221
     },
     {
       "id": "writer",
@@ -192,7 +192,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:20 ص",
       "lastActivityFull": "2026-12-14 02:20",
-      "ageMinutes": 214
+      "ageMinutes": 220
     },
     {
       "id": "watch",
@@ -207,7 +207,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:57 ص",
       "lastActivityFull": "2026-12-14 02:57",
-      "ageMinutes": 177
+      "ageMinutes": 183
     },
     {
       "id": "zigacct",
@@ -222,7 +222,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "3:15 ص",
       "lastActivityFull": "2026-12-14 03:15",
-      "ageMinutes": 160
+      "ageMinutes": 165
     },
     {
       "id": "reelprod",
@@ -237,7 +237,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "12:43 ص",
       "lastActivityFull": "2026-12-14 00:43",
-      "ageMinutes": 311
+      "ageMinutes": 316
     },
     {
       "id": "analyst",
@@ -252,7 +252,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:06 ص",
       "lastActivityFull": "2026-12-14 02:06",
-      "ageMinutes": 229
+      "ageMinutes": 234
     },
     {
       "id": "niche",
@@ -267,7 +267,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:09 ص",
       "lastActivityFull": "2026-12-14 02:09",
-      "ageMinutes": 225
+      "ageMinutes": 230
     },
     {
       "id": "5hnr8w8k",
@@ -282,7 +282,22 @@
       "status": "واقف",
       "lastActivity": "1:50 ص",
       "lastActivityFull": "2026-12-14 01:50",
-      "ageMinutes": 244
+      "ageMinutes": 249
+    },
+    {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "openWork": "مفيش شغل مفتوح",
+      "senior": true,
+      "task": "You are the General Manager of the user's Z Media operation",
+      "tone": "live",
+      "status": "شغال دلوقتي",
+      "lastActivity": "5:55 ص",
+      "lastActivityFull": "2026-12-14 05:55",
+      "ageMinutes": 5
     },
     {
       "id": "fbpage",
@@ -297,22 +312,7 @@
       "status": "مستني قرار",
       "lastActivity": "3:11 ص",
       "lastActivityFull": "2026-12-14 03:11",
-      "ageMinutes": 164
-    },
-    {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "openWork": "مفيش شغل مفتوح",
-      "senior": true,
-      "task": "You are the General Manager of the user's Z Media operation",
-      "tone": "off",
-      "status": "واقف",
-      "lastActivity": "3:55 ص",
-      "lastActivityFull": "2026-12-14 03:55",
-      "ageMinutes": 120
+      "ageMinutes": 169
     },
     {
       "id": "scout",
@@ -327,7 +327,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "2:10 ص",
       "lastActivityFull": "2026-12-14 02:10",
-      "ageMinutes": 224
+      "ageMinutes": 229
     },
     {
       "id": "ytchan",
@@ -342,7 +342,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "6:11 م",
       "lastActivityFull": "2026-12-13 18:11",
-      "ageMinutes": 703
+      "ageMinutes": 709
     },
     {
       "id": "hr",
@@ -357,7 +357,7 @@
       "status": "واقف",
       "lastActivity": "2:35 م",
       "lastActivityFull": "2026-12-13 14:35",
-      "ageMinutes": 919
+      "ageMinutes": 925
     },
     {
       "id": "logger",
@@ -372,7 +372,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:01 م",
       "lastActivityFull": "2026-12-13 22:01",
-      "ageMinutes": 474
+      "ageMinutes": 479
     },
     {
       "id": "pets",
@@ -387,7 +387,7 @@
       "status": "عنده شغل مفتوح",
       "lastActivity": "10:13 ص",
       "lastActivityFull": "2026-12-13 10:13",
-      "ageMinutes": 1181
+      "ageMinutes": 1187
     },
     {
       "id": "i2i",
@@ -417,7 +417,7 @@
       "status": "واقف",
       "lastActivity": "1:24 ص",
       "lastActivityFull": "2026-12-14 01:24",
-      "ageMinutes": 270
+      "ageMinutes": 276
     }
   ]
 }
