@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-14T22:19:33",
-  "readAtLabel": "14 ديسمبر 2026 — 10:19 م",
+  "readAt": "2026-12-14T22:25:18",
+  "readAtLabel": "14 ديسمبر 2026 — 10:25 م",
   "depts": [
     {
       "id": "d-admin",
@@ -37,8 +37,8 @@
       "room": "creative",
       "senior": false,
       "task": "شورتس وثيقة صفر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "seniordir",
@@ -85,6 +85,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "maarib-short",
+      "name": "شورت سد مأرب — واحد",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "reelprod",
       "name": "منتج الريلز",
       "title": "ريلز زيج زاج",
@@ -103,19 +114,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
-      "id": "maarib-short",
-      "name": "شورت سد مأرب — واحد",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "writer",
@@ -147,8 +147,8 @@
       "room": "social",
       "senior": false,
       "task": "YouTube performance monitored every three hours",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "editor",
