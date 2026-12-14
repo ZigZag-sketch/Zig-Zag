@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T00:54:51",
-  "readAtLabel": "15 ديسمبر 2026 — 12:54 ص",
+  "readAt": "2026-12-15T01:06:00",
+  "readAtLabel": "15 ديسمبر 2026 — 1:06 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -54,8 +54,8 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "مستني قرار"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "zig-zag",
@@ -65,8 +65,8 @@
       "room": "hr",
       "senior": false,
       "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "scout",
@@ -78,6 +78,17 @@
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "agent-fa150f",
+      "name": "نشر تيتي نفر ١ الضهر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "editor-gate",
@@ -122,17 +133,6 @@
       "task": "وكيل",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "agent-fa150f",
-      "name": "نشر تيتي نفر ١ الضهر",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "zig-zag-combined",
