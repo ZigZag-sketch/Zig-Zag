@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T11:09:01",
-  "readAtLabel": "15 ديسمبر 2026 — 11:09 ص",
+  "readAt": "2026-12-15T11:19:57",
+  "readAtLabel": "15 ديسمبر 2026 — 11:19 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,6 +36,17 @@
   ],
   "people": [
     {
+      "id": "zig-zag-7bfe4c25bc98",
+      "name": "شورت السينما — Zig Zag",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -45,17 +56,6 @@
       "task": "Instagram + Meta business account for Zig Zag",
       "tone": "idle",
       "status": "مستني قرار"
-    },
-    {
-      "id": "zig-zag-7bfe4c25bc98",
-      "name": "شورت السينما — Zig Zag",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "team-04ce28aa5755",
@@ -120,8 +120,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
