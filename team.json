@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T02:11:35",
-  "readAtLabel": "15 ديسمبر 2026 — 2:11 ص",
+  "readAt": "2026-12-15T02:49:56",
+  "readAtLabel": "15 ديسمبر 2026 — 2:49 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -98,8 +98,19 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "agent-426bf5",
@@ -120,17 +131,6 @@
       "room": "hr",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
