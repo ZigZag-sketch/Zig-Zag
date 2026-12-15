@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T02:55:28",
-  "readAtLabel": "15 ديسمبر 2026 — 2:55 ص",
+  "readAt": "2026-12-15T03:11:59",
+  "readAtLabel": "15 ديسمبر 2026 — 3:11 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -135,6 +135,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "YouTube performance monitored every three hours",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "gm",
       "name": "المدير العام",
       "title": "إدارة الفريق والقرارات",
@@ -252,17 +263,6 @@
       "room": "creative",
       "senior": false,
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "YouTube performance monitored every three hours",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     }
