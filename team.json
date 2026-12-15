@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T05:39:55",
-  "readAtLabel": "15 ديسمبر 2026 — 5:39 ص",
+  "readAt": "2026-12-15T05:45:33",
+  "readAtLabel": "15 ديسمبر 2026 — 5:45 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -109,8 +109,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
@@ -120,8 +120,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "agent-426bf5",
