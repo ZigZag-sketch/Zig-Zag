@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T09:24:47",
-  "readAtLabel": "15 ديسمبر 2026 — 9:24 ص",
+  "readAt": "2026-12-15T09:30:14",
+  "readAtLabel": "15 ديسمبر 2026 — 9:30 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -58,6 +58,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "agent-e0633c",
+      "name": "منتج الريلز",
+      "title": "ريلز زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
@@ -65,6 +76,17 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "شورتس وثيقة صفر",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -78,17 +100,6 @@
       "task": "وكيل",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "شورتس وثيقة صفر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
     },
     {
       "id": "writer",
@@ -199,17 +210,6 @@
       "task": "المقر ثلاثي الأبعاد",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "agent-e0633c",
-      "name": "منتج الريلز",
-      "title": "ريلز زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "analyst",
