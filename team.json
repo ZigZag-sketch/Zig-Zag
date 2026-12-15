@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T06:40:21",
-  "readAtLabel": "15 ديسمبر 2026 — 6:40 ص",
+  "readAt": "2026-12-15T06:45:48",
+  "readAtLabel": "15 ديسمبر 2026 — 6:45 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -98,8 +98,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
@@ -131,8 +131,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "agent-426bf5",
