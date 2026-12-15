@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T08:35:35",
-  "readAtLabel": "15 ديسمبر 2026 — 8:35 ص",
+  "readAt": "2026-12-15T08:41:05",
+  "readAtLabel": "15 ديسمبر 2026 — 8:41 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -87,8 +87,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "shorts",
@@ -109,8 +109,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "hegra",
@@ -131,8 +131,8 @@
       "room": "social",
       "senior": false,
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "gm",
@@ -166,17 +166,6 @@
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "agent-44e49d",
-      "name": "لينك فيديو ترند الطفل",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "إيه اللي فرقع دلوقتي: بحث تريند لوثيقة صفر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
     },
     {
       "id": "zig-zag-combined",
