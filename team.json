@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T19:39:20",
-  "readAtLabel": "15 ديسمبر 2026 — 7:39 م",
+  "readAt": "2026-12-15T19:50:16",
+  "readAtLabel": "15 ديسمبر 2026 — 7:50 م",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "editor-gate",
@@ -190,6 +190,17 @@
       "status": "واقف"
     },
     {
+      "id": "fbpage",
+      "name": "وكيل صفحة فيسبوك",
+      "title": "ريلز الصفحة",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
       "id": "pets",
       "name": "منتج ريلز الحيوانات",
       "title": "ريلز الحيوانات",
@@ -254,17 +265,6 @@
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "fbpage",
-      "name": "وكيل صفحة فيسبوك",
-      "title": "ريلز الصفحة",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "idle",
-      "status": "مستني قرار"
     }
   ]
 }
