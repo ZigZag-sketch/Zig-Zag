@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T09:52:10",
-  "readAtLabel": "15 ديسمبر 2026 — 9:52 ص",
+  "readAt": "2026-12-15T09:57:55",
+  "readAtLabel": "15 ديسمبر 2026 — 9:57 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -131,8 +131,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "scout",
