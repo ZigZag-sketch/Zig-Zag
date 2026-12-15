@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T23:07:33",
-  "readAtLabel": "15 ديسمبر 2026 — 11:07 م",
+  "readAt": "2026-12-15T23:13:01",
+  "readAtLabel": "15 ديسمبر 2026 — 11:13 م",
   "depts": [
     {
       "id": "d-admin",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-04ce28aa5755",
@@ -177,17 +177,6 @@
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "team-da52fe4fdbb8",
-      "name": "غلاف وأفاتار زيج زاج على يوتيوب",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "fbpage",
