@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T10:08:54",
-  "readAtLabel": "15 ديسمبر 2026 — 10:08 ص",
+  "readAt": "2026-12-15T10:20:51",
+  "readAtLabel": "15 ديسمبر 2026 — 10:20 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,17 +36,6 @@
   ],
   "people": [
     {
-      "id": "zig-zag",
-      "name": "شورت السينما — Zig Zag",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -58,15 +47,26 @@
       "status": "مستني قرار"
     },
     {
-      "id": "agent-e0633c",
+      "id": "zig-zag-7bfe4c25bc98",
+      "name": "شورت السينما — Zig Zag",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "team-04ce28aa5755",
       "name": "منتج الريلز",
       "title": "ريلز زيج زاج",
       "deptId": "d-prod",
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "editor-gate",
@@ -76,8 +76,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "shorts",
@@ -102,7 +102,7 @@
       "status": "مستني قرار"
     },
     {
-      "id": "zig-zag",
+      "id": "zig-zag-1cb75a59294c",
       "name": "شورت كورة مصري — Zig Zag",
       "title": "وكيل",
       "deptId": "d-team",
@@ -120,8 +120,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
@@ -157,7 +157,7 @@
       "status": "واقف"
     },
     {
-      "id": "agent-426bf5",
+      "id": "team-da52fe4fdbb8",
       "name": "غلاف وأفاتار زيج زاج على يوتيوب",
       "title": "وكيل",
       "deptId": "d-team",
@@ -168,7 +168,7 @@
       "status": "واقف"
     },
     {
-      "id": "agent-fa150f",
+      "id": "team-209ae5c7b1fb",
       "name": "نشر تيتي نفر ١ الضهر",
       "title": "وكيل",
       "deptId": "d-team",
@@ -179,7 +179,18 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "zig-zag-combined",
+      "id": "pets",
+      "name": "منتج ريلز الحيوانات",
+      "title": "ريلز الحيوانات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "zig-zag-combined-e2c84676dc85",
       "name": "Zig Zag combined logo designs",
       "title": "وكيل",
       "deptId": "d-team",
@@ -254,17 +265,6 @@
       "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "tone": "idle",
       "status": "مستني قرار"
-    },
-    {
-      "id": "pets",
-      "name": "منتج ريلز الحيوانات",
-      "title": "ريلز الحيوانات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     }
   ]
 }
