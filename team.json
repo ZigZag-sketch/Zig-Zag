@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T03:33:54",
-  "readAtLabel": "15 ديسمبر 2026 — 3:33 ص",
+  "readAt": "2026-12-15T03:39:18",
+  "readAtLabel": "15 ديسمبر 2026 — 3:39 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -98,8 +98,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "hegra",
