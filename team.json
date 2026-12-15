@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T03:55:47",
-  "readAtLabel": "15 ديسمبر 2026 — 3:55 ص",
+  "readAt": "2026-12-15T04:12:12",
+  "readAtLabel": "15 ديسمبر 2026 — 4:12 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -98,8 +98,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "hegra",
@@ -135,6 +135,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "watch",
       "name": "وكيل المتابعة",
       "title": "يوتيوب وفيسبوك",
@@ -144,17 +155,6 @@
       "task": "YouTube performance monitored every three hours",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "zig-zag-combined",
