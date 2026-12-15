@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T11:19:57",
-  "readAtLabel": "15 ديسمبر 2026 — 11:19 ص",
+  "readAt": "2026-12-15T11:25:34",
+  "readAtLabel": "15 ديسمبر 2026 — 11:25 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "hr",
       "senior": false,
       "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "zigacct",
