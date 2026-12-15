@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T09:30:14",
-  "readAtLabel": "15 ديسمبر 2026 — 9:30 ص",
+  "readAt": "2026-12-15T09:35:45",
+  "readAtLabel": "15 ديسمبر 2026 — 9:35 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -87,8 +87,19 @@
       "room": "creative",
       "senior": false,
       "task": "شورتس وثيقة صفر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "writer",
+      "name": "الكاتب",
+      "title": "سكريبتات زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "zig-zag",
@@ -102,17 +113,6 @@
       "status": "واقف"
     },
     {
-      "id": "writer",
-      "name": "الكاتب",
-      "title": "سكريبتات زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "watch",
       "name": "وكيل المتابعة",
       "title": "يوتيوب وفيسبوك",
@@ -120,8 +120,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "hegra",
