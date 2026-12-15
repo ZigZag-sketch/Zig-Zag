@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T12:53:03",
-  "readAtLabel": "15 ديسمبر 2026 — 12:53 م",
+  "readAt": "2026-12-15T13:04:08",
+  "readAtLabel": "15 ديسمبر 2026 — 1:04 م",
   "depts": [
     {
       "id": "d-admin",
@@ -86,9 +86,9 @@
       "deptId": "d-prod",
       "room": "creative",
       "senior": false,
-      "task": "شورتس وثيقة صفر",
-      "tone": "off",
-      "status": "واقف"
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "watch",
@@ -135,6 +135,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "team-209ae5c7b1fb",
+      "name": "نشر تيتي نفر ١ الضهر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "scout",
       "name": "السكاوت",
       "title": "رصد التريند اليومي",
@@ -144,17 +155,6 @@
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "team-209ae5c7b1fb",
-      "name": "نشر تيتي نفر ١ الضهر",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "مستني قرار"
     },
     {
       "id": "gm",
