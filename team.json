@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T07:24:05",
-  "readAtLabel": "15 ديسمبر 2026 — 7:24 ص",
+  "readAt": "2026-12-15T07:29:38",
+  "readAtLabel": "15 ديسمبر 2026 — 7:29 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -54,8 +54,8 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "مستني قرار"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "zig-zag",
