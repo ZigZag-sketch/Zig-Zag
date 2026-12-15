@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T04:23:13",
-  "readAtLabel": "15 ديسمبر 2026 — 4:23 ص",
+  "readAt": "2026-12-15T04:39:34",
+  "readAtLabel": "15 ديسمبر 2026 — 4:39 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,17 +36,6 @@
   ],
   "people": [
     {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "zig-zag",
       "name": "شورت السينما — Zig Zag",
       "title": "وكيل",
@@ -56,6 +45,17 @@
       "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "zig-zag",
