@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T09:02:49",
-  "readAtLabel": "15 ديسمبر 2026 — 9:02 ص",
+  "readAt": "2026-12-15T09:08:46",
+  "readAtLabel": "15 ديسمبر 2026 — 9:08 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -58,6 +58,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "zig-zag",
       "name": "شورت كورة مصري — Zig Zag",
       "title": "وكيل",
@@ -69,15 +80,15 @@
       "status": "واقف"
     },
     {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
       "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "task": "شورتس وثيقة صفر",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "writer",
@@ -100,17 +111,6 @@
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
       "tone": "live",
       "status": "شغال دلوقتي"
-    },
-    {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "شورتس وثيقة صفر",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "hegra",
