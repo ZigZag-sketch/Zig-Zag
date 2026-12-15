@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T10:41:38",
-  "readAtLabel": "15 ديسمبر 2026 — 10:41 ص",
+  "readAt": "2026-12-15T10:47:08",
+  "readAtLabel": "15 ديسمبر 2026 — 10:47 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -120,8 +120,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
