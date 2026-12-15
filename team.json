@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T01:07:59",
-  "readAtLabel": "16 ديسمبر 2026 — 1:07 ص",
+  "readAt": "2026-12-16T01:13:26",
+  "readAtLabel": "16 ديسمبر 2026 — 1:13 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "gm",
@@ -56,6 +56,17 @@
       "task": "إدارة الفريق والقرارات",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-209ae5c7b1fb",
@@ -78,17 +89,6 @@
       "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
       "tone": "idle",
       "status": "مستني قرار"
-    },
-    {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "three_d",
