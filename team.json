@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T23:56:41",
-  "readAtLabel": "15 ديسمبر 2026 — 11:56 م",
+  "readAt": "2026-12-16T00:02:15",
+  "readAtLabel": "16 ديسمبر 2026 — 12:02 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -47,72 +47,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
-      "id": "team-04ce28aa5755",
-      "name": "منتج الريلز",
-      "title": "ريلز زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "writer",
-      "name": "الكاتب",
-      "title": "سكريبتات زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "zig-zag-1cb75a59294c",
       "name": "شورت كورة مصري — Zig Zag",
       "title": "وكيل",
@@ -135,13 +69,57 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
+      "id": "maarib-short",
+      "name": "شورت سد مأرب — واحد",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
+      "id": "three_d",
+      "name": "خبير ٣D",
+      "title": "المقر ثلاثي الأبعاد",
       "deptId": "d-prod",
       "room": "creative",
       "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "task": "المقر ثلاثي الأبعاد",
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
+      "id": "team-04ce28aa5755",
+      "name": "منتج الريلز",
+      "title": "ريلز زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "writer",
+      "name": "الكاتب",
+      "title": "سكريبتات زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -157,6 +135,39 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "analyst",
+      "name": "الأناليست",
+      "title": "أرقام القناة والمنصات",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
+      "id": "niche",
+      "name": "وكيل النيتش",
+      "title": "اختيار النيتش",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
       "id": "gm",
       "name": "المدير العام",
       "title": "إدارة الفريق والقرارات",
@@ -168,6 +179,17 @@
       "status": "واقف"
     },
     {
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
       "id": "sudan",
       "name": "منتج أهرامات السودان",
       "title": "إنتاج الحلقات",
@@ -175,6 +197,17 @@
       "room": "creative",
       "senior": false,
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -201,48 +234,15 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "maarib-short",
-      "name": "شورت سد مأرب — واحد",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
       "senior": false,
-      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
-      "id": "three_d",
-      "name": "خبير ٣D",
-      "title": "المقر ثلاثي الأبعاد",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "المقر ثلاثي الأبعاد",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "analyst",
-      "name": "الأناليست",
-      "title": "أرقام القناة والمنصات",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
-      "id": "niche",
-      "name": "وكيل النيتش",
-      "title": "اختيار النيتش",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "recent",
+      "status": "خلّص"
     }
   ]
 }
