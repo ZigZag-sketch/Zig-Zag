@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T08:41:05",
-  "readAtLabel": "15 ديسمبر 2026 — 8:41 ص",
+  "readAt": "2026-12-15T08:46:24",
+  "readAtLabel": "15 ديسمبر 2026 — 8:46 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "writer",
@@ -87,8 +87,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "shorts",
@@ -109,8 +109,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
@@ -144,6 +144,17 @@
       "task": "إدارة الفريق والقرارات",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "agent-6b7b55",
+      "name": "فيديوهات ترند الساعة",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "إيه اللي فرقع دلوقتي: بحث تريند لوثيقة صفر",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "agent-426bf5",
