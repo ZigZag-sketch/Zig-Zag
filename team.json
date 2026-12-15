@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T22:51:02",
-  "readAtLabel": "15 ديسمبر 2026 — 10:51 م",
+  "readAt": "2026-12-15T22:56:42",
+  "readAtLabel": "15 ديسمبر 2026 — 10:56 م",
   "depts": [
     {
       "id": "d-admin",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-04ce28aa5755",
@@ -210,17 +210,6 @@
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "zig-zag-combined-e2c84676dc85",
-      "name": "Zig Zag combined logo designs",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "maarib-short",
