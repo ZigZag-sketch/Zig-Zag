@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T07:13:05",
-  "readAtLabel": "15 ديسمبر 2026 — 7:13 ص",
+  "readAt": "2026-12-15T07:18:39",
+  "readAtLabel": "15 ديسمبر 2026 — 7:18 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "hr",
       "senior": false,
       "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "zigacct",
@@ -98,8 +98,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
