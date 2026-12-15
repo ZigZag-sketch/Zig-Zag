@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T14:15:23",
-  "readAtLabel": "15 ديسمبر 2026 — 2:15 م",
+  "readAt": "2026-12-15T14:20:53",
+  "readAtLabel": "15 ديسمبر 2026 — 2:20 م",
   "depts": [
     {
       "id": "d-admin",
@@ -80,6 +80,17 @@
       "status": "واقف"
     },
     {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "shorts",
       "name": "منتج الشورتس",
       "title": "شورتس وثيقة صفر",
@@ -89,17 +100,6 @@
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
     },
     {
       "id": "writer",
@@ -142,8 +142,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "scout",
@@ -164,8 +164,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "sudan",
