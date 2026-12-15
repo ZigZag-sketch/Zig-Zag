@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T00:02:15",
-  "readAtLabel": "16 ديسمبر 2026 — 12:02 ص",
+  "readAt": "2026-12-16T00:13:20",
+  "readAtLabel": "16 ديسمبر 2026 — 12:13 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -35,6 +35,17 @@
     }
   ],
   "people": [
+    {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
     {
       "id": "zig-zag-7bfe4c25bc98",
       "name": "شورت السينما — Zig Zag",
@@ -232,17 +243,6 @@
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
     }
   ]
 }
