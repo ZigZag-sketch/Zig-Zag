@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T17:05:06",
-  "readAtLabel": "15 ديسمبر 2026 — 5:05 م",
+  "readAt": "2026-12-15T17:10:38",
+  "readAtLabel": "15 ديسمبر 2026 — 5:10 م",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "editor-gate",
@@ -87,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "shorts",
