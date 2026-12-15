@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T00:29:33",
-  "readAtLabel": "16 ديسمبر 2026 — 12:29 ص",
+  "readAt": "2026-12-16T00:35:06",
+  "readAtLabel": "16 ديسمبر 2026 — 12:35 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -56,17 +56,6 @@
       "task": "إدارة الفريق والقرارات",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "zig-zag-7bfe4c25bc98",
-      "name": "شورت السينما — Zig Zag",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت «إيه اللي الناس كلها بتتفرج عليه؟» — سينما",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "team-209ae5c7b1fb",
