@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T13:04:08",
-  "readAtLabel": "15 ديسمبر 2026 — 1:04 م",
+  "readAt": "2026-12-15T13:09:42",
+  "readAtLabel": "15 ديسمبر 2026 — 1:09 م",
   "depts": [
     {
       "id": "d-admin",
@@ -55,7 +55,7 @@
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
       "tone": "idle",
-      "status": "مستني قرار"
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "team-04ce28aa5755",
@@ -98,8 +98,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "writer",
@@ -124,17 +124,6 @@
       "status": "واقف"
     },
     {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "team-209ae5c7b1fb",
       "name": "نشر تيتي نفر ١ الضهر",
       "title": "وكيل",
@@ -144,6 +133,17 @@
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "scout",
