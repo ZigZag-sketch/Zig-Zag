@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T06:29:25",
-  "readAtLabel": "15 ديسمبر 2026 — 6:29 ص",
+  "readAt": "2026-12-15T06:34:50",
+  "readAtLabel": "15 ديسمبر 2026 — 6:34 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -54,8 +54,8 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "zig-zag",
@@ -91,17 +91,6 @@
       "status": "واقف"
     },
     {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "watch",
       "name": "وكيل المتابعة",
       "title": "يوتيوب وفيسبوك",
@@ -109,6 +98,17 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -122,6 +122,17 @@
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "writer",
+      "name": "الكاتب",
+      "title": "سكريبتات زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "agent-426bf5",
@@ -155,17 +166,6 @@
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "writer",
-      "name": "الكاتب",
-      "title": "سكريبتات زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
     },
     {
       "id": "zig-zag-combined",
