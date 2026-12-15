@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-15T08:46:24",
-  "readAtLabel": "15 ديسمبر 2026 — 8:46 ص",
+  "readAt": "2026-12-15T08:51:50",
+  "readAtLabel": "15 ديسمبر 2026 — 8:51 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "writer",
@@ -87,6 +87,17 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -102,17 +113,6 @@
       "status": "واقف"
     },
     {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "hegra",
       "name": "منتج حلقة الحِجر",
       "title": "إنتاج الحلقات",
@@ -120,8 +120,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "scout",
@@ -135,17 +135,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "agent-6b7b55",
       "name": "فيديوهات ترند الساعة",
       "title": "وكيل",
@@ -155,6 +144,17 @@
       "task": "إيه اللي فرقع دلوقتي: بحث تريند لوثيقة صفر",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "agent-426bf5",
