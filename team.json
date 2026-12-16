@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T08:09:43",
-  "readAtLabel": "16 ديسمبر 2026 — 8:09 ص",
+  "readAt": "2026-12-16T08:15:06",
+  "readAtLabel": "16 ديسمبر 2026 — 8:15 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "مستني قرار"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "shorts",
@@ -89,6 +89,17 @@
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "tone": "idle",
       "status": "مستني قرار"
+    },
+    {
+      "id": "writer",
+      "name": "الكاتب",
+      "title": "سكريبتات زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "editor-gate",
@@ -177,17 +188,6 @@
       "task": "إدارة الفريق والقرارات",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "writer",
-      "name": "الكاتب",
-      "title": "سكريبتات زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "maarib-short",
