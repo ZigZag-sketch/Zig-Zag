@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T02:57:36",
-  "readAtLabel": "16 ديسمبر 2026 — 2:57 ص",
+  "readAt": "2026-12-16T03:02:59",
+  "readAtLabel": "16 ديسمبر 2026 — 3:02 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,19 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
-      "id": "zgzeg-2a329bd3e5be",
-      "name": "توحيد هاندل @zgzeg",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "كل الهاندل على قناة زيج زاج يبقى @zgzeg",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-07c49228e7d8",
@@ -76,8 +65,8 @@
       "room": "hr",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "editor-gate",
