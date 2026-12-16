@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T05:25:19",
-  "readAtLabel": "16 ديسمبر 2026 — 5:25 ص",
+  "readAt": "2026-12-16T05:30:55",
+  "readAtLabel": "16 ديسمبر 2026 — 5:30 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "watch",
@@ -54,15 +54,15 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
-      "id": "team-209ae5c7b1fb",
-      "name": "نشر تيتي نفر ١ الضهر",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "live",
@@ -78,6 +78,17 @@
       "task": "تقييم شورت الحِجر اللي رفعه بنفسه (FfhB7aKqIKU)",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-209ae5c7b1fb",
+      "name": "نشر تيتي نفر ١ الضهر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "editor-gate",
@@ -98,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "شقوق الأرض في الوادي الجديد — تحقق وزاوية لوثيقة صفر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-07c49228e7d8",
@@ -111,17 +122,6 @@
       "task": "وكيل",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "مستني قرار"
     },
     {
       "id": "writer",
