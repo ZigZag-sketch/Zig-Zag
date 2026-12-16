@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T05:58:10",
-  "readAtLabel": "16 ديسمبر 2026 — 5:58 ص",
+  "readAt": "2026-12-16T06:03:43",
+  "readAtLabel": "16 ديسمبر 2026 — 6:03 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -54,6 +54,17 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "sudan",
+      "name": "منتج أهرامات السودان",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -80,17 +91,6 @@
       "status": "شغال دلوقتي"
     },
     {
-      "id": "sudan",
-      "name": "منتج أهرامات السودان",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "team-09ade31dfe77",
       "name": "تقييم شورت الحِجر",
       "title": "وكيل",
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "team-209ae5c7b1fb",
@@ -153,8 +153,8 @@
       "room": "hr",
       "senior": false,
       "task": "10 أفكار شورتس لزيج زاج — يختار منها 3",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-70653bb972f3",
@@ -164,8 +164,8 @@
       "room": "hr",
       "senior": false,
       "task": "10 أفكار شورتس لوثيقة صفر — يختار منها 3",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "writer",
