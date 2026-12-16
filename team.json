@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T01:57:15",
-  "readAtLabel": "16 ديسمبر 2026 — 1:57 ص",
+  "readAt": "2026-12-16T02:02:44",
+  "readAtLabel": "16 ديسمبر 2026 — 2:02 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,6 +43,17 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -54,17 +65,6 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
       "tone": "off",
       "status": "واقف"
     },
