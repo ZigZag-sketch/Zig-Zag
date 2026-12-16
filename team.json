@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T08:20:39",
-  "readAtLabel": "16 ديسمبر 2026 — 8:20 ص",
+  "readAt": "2026-12-16T08:26:04",
+  "readAtLabel": "16 ديسمبر 2026 — 8:26 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -186,6 +186,17 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "scout",
+      "name": "السكاوت",
+      "title": "رصد التريند اليومي",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -210,17 +221,6 @@
       "task": "المقر ثلاثي الأبعاد",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "scout",
-      "name": "السكاوت",
-      "title": "رصد التريند اليومي",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "analyst",
