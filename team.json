@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T23:42:24",
-  "readAtLabel": "16 ديسمبر 2026 — 11:42 م",
+  "readAt": "2026-12-16T23:58:53",
+  "readAtLabel": "16 ديسمبر 2026 — 11:58 م",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "shorts",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "gm",
@@ -131,8 +131,8 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "writer",
