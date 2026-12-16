@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T00:09:52",
-  "readAtLabel": "17 ديسمبر 2026 — 12:09 ص",
+  "readAt": "2026-12-17T00:20:44",
+  "readAtLabel": "17 ديسمبر 2026 — 12:20 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -208,8 +208,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "zigacct",
