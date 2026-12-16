@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T19:42:05",
-  "readAtLabel": "16 ديسمبر 2026 — 7:42 م",
+  "readAt": "2026-12-16T19:47:26",
+  "readAtLabel": "16 ديسمبر 2026 — 7:47 م",
   "depts": [
     {
       "id": "d-admin",
@@ -212,6 +212,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "fbpage",
+      "name": "وكيل صفحة فيسبوك",
+      "title": "ريلز الصفحة",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "pets",
       "name": "منتج ريلز الحيوانات",
       "title": "ريلز الحيوانات",
@@ -265,17 +276,6 @@
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "fbpage",
-      "name": "وكيل صفحة فيسبوك",
-      "title": "ريلز الصفحة",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "idle",
-      "status": "مستني قرار"
     }
   ]
 }
