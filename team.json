@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T04:47:00",
-  "readAtLabel": "16 ديسمبر 2026 — 4:47 ص",
+  "readAt": "2026-12-16T04:57:56",
+  "readAtLabel": "16 ديسمبر 2026 — 4:57 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -58,6 +58,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "team-07c49228e7d8",
       "name": "شيت حسابات — من غير باسوردات",
       "title": "وكيل",
@@ -67,17 +78,6 @@
       "task": "شيت بكل حساباته ويوزرنيماته (من غير باسوردات)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "writer",
