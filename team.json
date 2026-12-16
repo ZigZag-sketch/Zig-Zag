@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T07:31:15",
-  "readAtLabel": "16 ديسمبر 2026 — 7:31 ص",
+  "readAt": "2026-12-16T07:47:46",
+  "readAtLabel": "16 ديسمبر 2026 — 7:47 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "hegra",
@@ -152,9 +152,9 @@
       "deptId": "d-team",
       "room": "hr",
       "senior": false,
-      "task": "شقوق الأرض في الوادي الجديد — تحقق وزاوية لوثيقة صفر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "task": "وكيل",
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "team-07c49228e7d8",
