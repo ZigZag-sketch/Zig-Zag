@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T05:14:30",
-  "readAtLabel": "16 ديسمبر 2026 — 5:14 ص",
+  "readAt": "2026-12-16T05:25:19",
+  "readAtLabel": "16 ديسمبر 2026 — 5:25 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -54,8 +54,30 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "team-209ae5c7b1fb",
+      "name": "نشر تيتي نفر ١ الضهر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-09ade31dfe77",
+      "name": "تقييم شورت الحِجر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "تقييم شورت الحِجر اللي رفعه بنفسه (FfhB7aKqIKU)",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "editor-gate",
@@ -69,6 +91,17 @@
       "status": "واقف"
     },
     {
+      "id": "team-1ae6d5c09028",
+      "name": "شقوق الوادي الجديد — تحقق وزاوية",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شقوق الأرض في الوادي الجديد — تحقق وزاوية لوثيقة صفر",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "team-07c49228e7d8",
       "name": "شيت حسابات — من غير باسوردات",
       "title": "وكيل",
@@ -80,6 +113,17 @@
       "status": "واقف"
     },
     {
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
       "id": "writer",
       "name": "الكاتب",
       "title": "سكريبتات زيج زاج",
@@ -87,28 +131,6 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "team-1ae6d5c09028",
-      "name": "شقوق الوادي الجديد — تحقق وزاوية",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "شقوق الأرض في الوادي الجديد — تحقق وزاوية لوثيقة صفر",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
-      "id": "team-209ae5c7b1fb",
-      "name": "نشر تيتي نفر ١ الضهر",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -175,17 +197,6 @@
       "room": "hr",
       "senior": false,
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
