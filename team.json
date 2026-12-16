@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T03:35:54",
-  "readAtLabel": "16 ديسمبر 2026 — 3:35 ص",
+  "readAt": "2026-12-16T03:41:23",
+  "readAtLabel": "16 ديسمبر 2026 — 3:41 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -58,6 +58,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "team-1ae6d5c09028",
+      "name": "شقوق الوادي الجديد — تحقق وزاوية",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "شقوق الأرض في الوادي الجديد — تحقق وزاوية لوثيقة صفر",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "team-209ae5c7b1fb",
       "name": "نشر تيتي نفر ١ الضهر",
       "title": "وكيل",
@@ -76,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "gm",
@@ -89,6 +100,28 @@
       "task": "إدارة الفريق والقرارات",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "team-04ce28aa5755",
+      "name": "منتج الريلز",
+      "title": "ريلز زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "writer",
+      "name": "الكاتب",
+      "title": "سكريبتات زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "maarib-short",
@@ -111,28 +144,6 @@
       "task": "المقر ثلاثي الأبعاد",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "team-04ce28aa5755",
-      "name": "منتج الريلز",
-      "title": "ريلز زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "writer",
-      "name": "الكاتب",
-      "title": "سكريبتات زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "scout",
