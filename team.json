@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T06:20:05",
-  "readAtLabel": "16 ديسمبر 2026 — 6:20 ص",
+  "readAt": "2026-12-16T06:25:33",
+  "readAtLabel": "16 ديسمبر 2026 — 6:25 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -65,6 +65,17 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -76,17 +87,6 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -124,6 +124,28 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "team-70653bb972f3",
+      "name": "10 أفكار شورتس — وثيقة صفر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-2cbddc208d9e",
+      "name": "10 أفكار شورتس — زيج زاج",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "team-1ae6d5c09028",
       "name": "شقوق الوادي الجديد — تحقق وزاوية",
       "title": "وكيل",
@@ -146,17 +168,6 @@
       "status": "واقف"
     },
     {
-      "id": "team-70653bb972f3",
-      "name": "10 أفكار شورتس — وثيقة صفر",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "10 أفكار شورتس لوثيقة صفر — يختار منها 3",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "gm",
       "name": "المدير العام",
       "title": "إدارة الفريق والقرارات",
@@ -164,19 +175,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
-      "id": "team-2cbddc208d9e",
-      "name": "10 أفكار شورتس — زيج زاج",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "10 أفكار شورتس لزيج زاج — يختار منها 3",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "writer",
