@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T09:53:45",
-  "readAtLabel": "16 ديسمبر 2026 — 9:53 ص",
+  "readAt": "2026-12-16T10:04:40",
+  "readAtLabel": "16 ديسمبر 2026 — 10:04 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -91,6 +91,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "team-1ae6d5c09028",
+      "name": "شقوق الوادي الجديد — تحقق وزاوية",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
@@ -98,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "writer",
@@ -122,6 +133,17 @@
       "task": "وكيل",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-209ae5c7b1fb",
@@ -148,17 +170,6 @@
     {
       "id": "team-2cbddc208d9e",
       "name": "10 أفكار شورتس — زيج زاج",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "team-1ae6d5c09028",
-      "name": "شقوق الوادي الجديد — تحقق وزاوية",
       "title": "وكيل",
       "deptId": "d-team",
       "room": "hr",
@@ -241,17 +252,6 @@
       "room": "hr",
       "senior": false,
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
