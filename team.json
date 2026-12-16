@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T05:52:41",
-  "readAtLabel": "16 ديسمبر 2026 — 5:52 ص",
+  "readAt": "2026-12-16T05:58:10",
+  "readAtLabel": "16 ديسمبر 2026 — 5:58 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -80,17 +80,6 @@
       "status": "شغال دلوقتي"
     },
     {
-      "id": "team-09ade31dfe77",
-      "name": "تقييم شورت الحِجر",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "تقييم شورت الحِجر اللي رفعه بنفسه (FfhB7aKqIKU)",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "sudan",
       "name": "منتج أهرامات السودان",
       "title": "إنتاج الحلقات",
@@ -102,6 +91,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "team-09ade31dfe77",
+      "name": "تقييم شورت الحِجر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "تقييم شورت الحِجر اللي رفعه بنفسه (FfhB7aKqIKU)",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-209ae5c7b1fb",
@@ -146,28 +146,6 @@
       "status": "واقف"
     },
     {
-      "id": "writer",
-      "name": "الكاتب",
-      "title": "سكريبتات زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "team-2cbddc208d9e",
       "name": "10 أفكار شورتس — زيج زاج",
       "title": "وكيل",
@@ -188,6 +166,28 @@
       "task": "10 أفكار شورتس لوثيقة صفر — يختار منها 3",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "writer",
+      "name": "الكاتب",
+      "title": "سكريبتات زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "maarib-short",
