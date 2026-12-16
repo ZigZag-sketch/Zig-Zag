@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T07:09:24",
-  "readAtLabel": "16 ديسمبر 2026 — 7:09 ص",
+  "readAt": "2026-12-16T07:14:51",
+  "readAtLabel": "16 ديسمبر 2026 — 7:14 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "sudan",
@@ -91,21 +91,21 @@
       "status": "مستني قرار"
     },
     {
-      "id": "team-09ade31dfe77",
-      "name": "تقييم شورت الحِجر",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
       "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-09ade31dfe77",
+      "name": "تقييم شورت الحِجر",
+      "title": "وكيل",
+      "deptId": "d-team",
       "room": "hr",
       "senior": false,
       "task": "وكيل",
