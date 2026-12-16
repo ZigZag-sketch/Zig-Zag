@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T01:43:29",
-  "readAtLabel": "17 ديسمبر 2026 — 1:43 ص",
+  "readAt": "2026-12-17T01:48:52",
+  "readAtLabel": "17 ديسمبر 2026 — 1:48 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,17 +36,6 @@
   ],
   "people": [
     {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "team-04ce28aa5755",
       "name": "منتج الريلز",
       "title": "ريلز زيج زاج",
@@ -56,6 +45,17 @@
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "watch",
