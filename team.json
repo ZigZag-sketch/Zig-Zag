@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T05:36:16",
-  "readAtLabel": "16 ديسمبر 2026 — 5:36 ص",
+  "readAt": "2026-12-16T05:41:50",
+  "readAtLabel": "16 ديسمبر 2026 — 5:41 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "watch",
@@ -65,8 +65,19 @@
       "room": "creative",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-09ade31dfe77",
@@ -76,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "تقييم شورت الحِجر اللي رفعه بنفسه (FfhB7aKqIKU)",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "team-209ae5c7b1fb",
@@ -133,17 +144,6 @@
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
     },
     {
       "id": "gm",
