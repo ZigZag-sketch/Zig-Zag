@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T00:20:44",
-  "readAtLabel": "17 ديسمبر 2026 — 12:20 ص",
+  "readAt": "2026-12-17T00:26:20",
+  "readAtLabel": "17 ديسمبر 2026 — 12:26 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -35,6 +35,17 @@
     }
   ],
   "people": [
+    {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
     {
       "id": "team-2cbddc208d9e",
       "name": "10 أفكار شورتس — زيج زاج",
@@ -201,17 +212,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "zigacct",
       "name": "مسؤول حساب Zig Zag",
       "title": "إدارة الحساب",
@@ -274,8 +274,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     }
   ]
 }
