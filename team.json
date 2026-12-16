@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T10:10:05",
-  "readAtLabel": "16 ديسمبر 2026 — 10:10 ص",
+  "readAt": "2026-12-16T10:15:36",
+  "readAtLabel": "16 ديسمبر 2026 — 10:15 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -98,8 +98,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "editor-gate",
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "zigacct",
@@ -212,6 +212,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "pets",
+      "name": "منتج ريلز الحيوانات",
+      "title": "ريلز الحيوانات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "maarib-short",
       "name": "شورت سد مأرب — واحد",
       "title": "وكيل",
@@ -265,17 +276,6 @@
       "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "tone": "idle",
       "status": "مستني قرار"
-    },
-    {
-      "id": "pets",
-      "name": "منتج ريلز الحيوانات",
-      "title": "ريلز الحيوانات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     }
   ]
 }
