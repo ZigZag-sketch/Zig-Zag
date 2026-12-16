@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T06:14:44",
-  "readAtLabel": "16 ديسمبر 2026 — 6:14 ص",
+  "readAt": "2026-12-16T06:20:05",
+  "readAtLabel": "16 ديسمبر 2026 — 6:20 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "sudan",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "hegra",
@@ -87,8 +87,8 @@
       "room": "creative",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-09ade31dfe77",
@@ -146,17 +146,6 @@
       "status": "واقف"
     },
     {
-      "id": "team-2cbddc208d9e",
-      "name": "10 أفكار شورتس — زيج زاج",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "10 أفكار شورتس لزيج زاج — يختار منها 3",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "team-70653bb972f3",
       "name": "10 أفكار شورتس — وثيقة صفر",
       "title": "وكيل",
@@ -164,6 +153,28 @@
       "room": "hr",
       "senior": false,
       "task": "10 أفكار شورتس لوثيقة صفر — يختار منها 3",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-2cbddc208d9e",
+      "name": "10 أفكار شورتس — زيج زاج",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "10 أفكار شورتس لزيج زاج — يختار منها 3",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -177,17 +188,6 @@
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "maarib-short",
