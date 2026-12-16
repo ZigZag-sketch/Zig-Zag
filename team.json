@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T03:30:21",
-  "readAtLabel": "16 ديسمبر 2026 — 3:30 ص",
+  "readAt": "2026-12-16T03:35:54",
+  "readAtLabel": "16 ديسمبر 2026 — 3:35 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "gm",
