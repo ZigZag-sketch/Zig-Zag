@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T03:46:52",
-  "readAtLabel": "16 ديسمبر 2026 — 3:46 ص",
+  "readAt": "2026-12-16T03:52:18",
+  "readAtLabel": "16 ديسمبر 2026 — 3:52 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-04ce28aa5755",
@@ -76,8 +76,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-1ae6d5c09028",
@@ -87,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "شقوق الأرض في الوادي الجديد — تحقق وزاوية لوثيقة صفر",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "team-209ae5c7b1fb",
