@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T14:11:27",
-  "readAtLabel": "16 ديسمبر 2026 — 2:11 م",
+  "readAt": "2026-12-16T14:16:55",
+  "readAtLabel": "16 ديسمبر 2026 — 2:16 م",
   "depts": [
     {
       "id": "d-admin",
@@ -98,8 +98,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-1ae6d5c09028",
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "zigacct",
