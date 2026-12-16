@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T08:15:06",
-  "readAtLabel": "16 ديسمبر 2026 — 8:15 ص",
+  "readAt": "2026-12-16T08:20:39",
+  "readAtLabel": "16 ديسمبر 2026 — 8:20 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "hegra",
@@ -186,8 +186,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "maarib-short",
