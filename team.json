@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T00:26:20",
-  "readAtLabel": "17 ديسمبر 2026 — 12:26 ص",
+  "readAt": "2026-12-17T00:31:47",
+  "readAtLabel": "17 ديسمبر 2026 — 12:31 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,6 +43,39 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -124,17 +157,6 @@
       "status": "مستني قرار"
     },
     {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "three_d",
       "name": "خبير ٣D",
       "title": "المقر ثلاثي الأبعاد",
@@ -212,17 +234,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "sudan",
       "name": "منتج أهرامات السودان",
       "title": "إنتاج الحلقات",
@@ -265,17 +276,6 @@
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
     }
   ]
 }
