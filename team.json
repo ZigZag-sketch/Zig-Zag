@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T10:37:33",
-  "readAtLabel": "16 ديسمبر 2026 — 10:37 ص",
+  "readAt": "2026-12-16T10:43:03",
+  "readAtLabel": "16 ديسمبر 2026 — 10:43 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -91,17 +91,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "team-1ae6d5c09028",
-      "name": "شقوق الوادي الجديد — تحقق وزاوية",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
@@ -111,6 +100,17 @@
       "task": "وكيل",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-1ae6d5c09028",
+      "name": "شقوق الوادي الجديد — تحقق وزاوية",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "zigacct",
