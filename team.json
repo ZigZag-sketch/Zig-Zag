@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-16T05:47:12",
-  "readAtLabel": "16 ديسمبر 2026 — 5:47 ص",
+  "readAt": "2026-12-16T05:52:41",
+  "readAtLabel": "16 ديسمبر 2026 — 5:52 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "creative",
       "senior": false,
       "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-09ade31dfe77",
@@ -89,6 +89,17 @@
       "task": "تقييم شورت الحِجر اللي رفعه بنفسه (FfhB7aKqIKU)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "sudan",
+      "name": "منتج أهرامات السودان",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "editor-gate",
@@ -157,6 +168,28 @@
       "status": "واقف"
     },
     {
+      "id": "team-2cbddc208d9e",
+      "name": "10 أفكار شورتس — زيج زاج",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "10 أفكار شورتس لزيج زاج — يختار منها 3",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-70653bb972f3",
+      "name": "10 أفكار شورتس — وثيقة صفر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "10 أفكار شورتس لوثيقة صفر — يختار منها 3",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "maarib-short",
       "name": "شورت سد مأرب — واحد",
       "title": "وكيل",
@@ -219,17 +252,6 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "sudan",
-      "name": "منتج أهرامات السودان",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
