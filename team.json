@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T19:42:34",
-  "readAtLabel": "17 ديسمبر 2026 — 7:42 م",
+  "readAt": "2026-12-17T19:48:02",
+  "readAtLabel": "17 ديسمبر 2026 — 7:48 م",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-32cfa3069497",
@@ -179,6 +179,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "fbpage",
+      "name": "وكيل صفحة فيسبوك",
+      "title": "ريلز الصفحة",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "maarib-short",
       "name": "شورت سد مأرب — واحد",
       "title": "وكيل",
@@ -221,17 +232,6 @@
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "fbpage",
-      "name": "وكيل صفحة فيسبوك",
-      "title": "ريلز الصفحة",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "idle",
-      "status": "مستني قرار"
     }
   ]
 }
