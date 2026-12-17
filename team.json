@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T11:07:47",
-  "readAtLabel": "17 ديسمبر 2026 — 11:07 ص",
+  "readAt": "2026-12-17T11:13:15",
+  "readAtLabel": "17 ديسمبر 2026 — 11:13 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-32cfa3069497",
@@ -131,8 +131,19 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
+      "id": "team-19ac746f8d54",
+      "name": "الوادي الجديد — متابعة التقرير النهائي",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "scout",
@@ -155,17 +166,6 @@
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "team-19ac746f8d54",
-      "name": "الوادي الجديد — متابعة التقرير النهائي",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "pets",
