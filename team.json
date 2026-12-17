@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T04:16:47",
-  "readAtLabel": "17 ديسمبر 2026 — 4:16 ص",
+  "readAt": "2026-12-17T04:22:12",
+  "readAtLabel": "17 ديسمبر 2026 — 4:22 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "watch",
@@ -69,17 +69,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "team-7c53c0cd55f4",
-      "name": "شيت حسابات — من غير باسوردات",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "gm",
       "name": "المدير العام",
       "title": "إدارة الفريق والقرارات",
@@ -87,6 +76,17 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-7c53c0cd55f4",
+      "name": "شيت حسابات — من غير باسوردات",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
       "tone": "off",
       "status": "واقف"
     },
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-19ac746f8d54",
