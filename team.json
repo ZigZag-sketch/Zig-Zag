@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T01:48:52",
-  "readAtLabel": "17 ديسمبر 2026 — 1:48 ص",
+  "readAt": "2026-12-17T02:00:32",
+  "readAtLabel": "17 ديسمبر 2026 — 2:00 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,15 +36,15 @@
   ],
   "people": [
     {
-      "id": "team-04ce28aa5755",
+      "id": "team-32cfa3069497",
       "name": "منتج الريلز",
       "title": "ريلز زيج زاج",
       "deptId": "d-prod",
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "hegra",
@@ -65,8 +65,19 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-7c53c0cd55f4",
+      "name": "شيت حسابات — من غير باسوردات",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "zigacct",
@@ -98,11 +109,11 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
-      "id": "team-2cbddc208d9e",
+      "id": "team-f739fe407397",
       "name": "10 أفكار شورتس — زيج زاج",
       "title": "وكيل",
       "deptId": "d-team",
@@ -113,7 +124,7 @@
       "status": "واقف"
     },
     {
-      "id": "team-70653bb972f3",
+      "id": "team-a1e5353abeea",
       "name": "10 أفكار شورتس — وثيقة صفر",
       "title": "وكيل",
       "deptId": "d-team",
@@ -124,7 +135,7 @@
       "status": "واقف"
     },
     {
-      "id": "team-09ade31dfe77",
+      "id": "team-45cf1fd64469",
       "name": "تقييم شورت الحِجر",
       "title": "وكيل",
       "deptId": "d-team",
@@ -135,7 +146,7 @@
       "status": "واقف"
     },
     {
-      "id": "team-1ae6d5c09028",
+      "id": "team-3ae95aae6749",
       "name": "شقوق الوادي الجديد — تحقق وزاوية",
       "title": "وكيل",
       "deptId": "d-team",
@@ -146,7 +157,7 @@
       "status": "واقف"
     },
     {
-      "id": "team-07c49228e7d8",
+      "id": "team-d8ec15f48d18",
       "name": "شيت حسابات — من غير باسوردات",
       "title": "وكيل",
       "deptId": "d-team",
@@ -157,7 +168,7 @@
       "status": "واقف"
     },
     {
-      "id": "team-209ae5c7b1fb",
+      "id": "team-2f215de7ac7f",
       "name": "نشر تيتي نفر ١ الضهر",
       "title": "وكيل",
       "deptId": "d-team",
