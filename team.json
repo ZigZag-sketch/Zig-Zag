@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T23:54:31",
-  "readAtLabel": "17 ديسمبر 2026 — 11:54 م",
+  "readAt": "2026-12-18T00:05:25",
+  "readAtLabel": "18 ديسمبر 2026 — 12:05 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -36,35 +36,57 @@
   ],
   "people": [
     {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
+      "id": "team-19ac746f8d54",
+      "name": "الوادي الجديد — متابعة التقرير النهائي",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
       "senior": false,
-      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
+      "tone": "off",
+      "status": "واقف"
     },
     {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
+      "id": "team-7c53c0cd55f4",
+      "name": "شيت حسابات — من غير باسوردات",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
+      "id": "maarib-short",
+      "name": "شورت سد مأرب — واحد",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
+      "id": "three_d",
+      "name": "خبير ٣D",
+      "title": "المقر ثلاثي الأبعاد",
       "deptId": "d-prod",
       "room": "creative",
       "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
+      "task": "المقر ثلاثي الأبعاد",
       "tone": "off",
       "status": "واقف"
     },
@@ -80,50 +102,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
-    },
-    {
-      "id": "zigacct",
-      "name": "مسؤول حساب Zig Zag",
-      "title": "إدارة الحساب",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "team-7c53c0cd55f4",
-      "name": "شيت حسابات — من غير باسوردات",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "writer",
       "name": "الكاتب",
       "title": "سكريبتات زيج زاج",
@@ -131,28 +109,6 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "team-19ac746f8d54",
-      "name": "الوادي الجديد — متابعة التقرير النهائي",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "sudan",
-      "name": "منتج أهرامات السودان",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -166,50 +122,6 @@
       "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "pets",
-      "name": "منتج ريلز الحيوانات",
-      "title": "ريلز الحيوانات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "fbpage",
-      "name": "وكيل صفحة فيسبوك",
-      "title": "ريلز الصفحة",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
-      "id": "maarib-short",
-      "name": "شورت سد مأرب — واحد",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
-      "tone": "idle",
-      "status": "مستني قرار"
-    },
-    {
-      "id": "three_d",
-      "name": "خبير ٣D",
-      "title": "المقر ثلاثي الأبعاد",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "المقر ثلاثي الأبعاد",
-      "tone": "off",
-      "status": "واقف"
     },
     {
       "id": "analyst",
@@ -232,6 +144,94 @@
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
+      "id": "zigacct",
+      "name": "مسؤول حساب Zig Zag",
+      "title": "إدارة الحساب",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Instagram + Meta business account for Zig Zag",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "sudan",
+      "name": "منتج أهرامات السودان",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "fbpage",
+      "name": "وكيل صفحة فيسبوك",
+      "title": "ريلز الصفحة",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
+      "tone": "idle",
+      "status": "مستني قرار"
+    },
+    {
+      "id": "pets",
+      "name": "منتج ريلز الحيوانات",
+      "title": "ريلز الحيوانات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "recent",
+      "status": "خلّص"
     }
   ]
 }
