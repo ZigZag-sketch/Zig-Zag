@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T21:10:21",
-  "readAtLabel": "17 ديسمبر 2026 — 9:10 م",
+  "readAt": "2026-12-17T21:21:04",
+  "readAtLabel": "17 ديسمبر 2026 — 9:21 م",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "gm",
@@ -65,8 +65,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "team-32cfa3069497",
@@ -98,8 +98,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "zigacct",
@@ -146,17 +146,6 @@
       "status": "واقف"
     },
     {
-      "id": "scout",
-      "name": "السكاوت",
-      "title": "رصد التريند اليومي",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "sudan",
       "name": "منتج أهرامات السودان",
       "title": "إنتاج الحلقات",
@@ -164,6 +153,17 @@
       "room": "creative",
       "senior": false,
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "scout",
+      "name": "السكاوت",
+      "title": "رصد التريند اليومي",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
