@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T23:16:13",
-  "readAtLabel": "17 ديسمبر 2026 — 11:16 م",
+  "readAt": "2026-12-17T23:21:35",
+  "readAtLabel": "17 ديسمبر 2026 — 11:21 م",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
@@ -142,8 +142,8 @@
       "room": "hr",
       "senior": false,
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "sudan",
