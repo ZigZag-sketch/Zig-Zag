@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T06:12:01",
-  "readAtLabel": "17 ديسمبر 2026 — 6:12 ص",
+  "readAt": "2026-12-17T06:17:27",
+  "readAtLabel": "17 ديسمبر 2026 — 6:17 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "watch",
