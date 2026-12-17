@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T11:18:37",
-  "readAtLabel": "17 ديسمبر 2026 — 11:18 ص",
+  "readAt": "2026-12-17T11:24:05",
+  "readAtLabel": "17 ديسمبر 2026 — 11:24 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -142,8 +142,8 @@
       "room": "hr",
       "senior": false,
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "scout",
