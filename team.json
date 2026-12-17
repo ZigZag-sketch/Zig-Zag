@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T12:35:26",
-  "readAtLabel": "17 ديسمبر 2026 — 12:35 م",
+  "readAt": "2026-12-17T12:40:48",
+  "readAtLabel": "17 ديسمبر 2026 — 12:40 م",
   "depts": [
     {
       "id": "d-admin",
@@ -65,8 +65,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "shorts",
@@ -131,8 +131,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "team-19ac746f8d54",
