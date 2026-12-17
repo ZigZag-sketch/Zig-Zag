@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T20:59:24",
-  "readAtLabel": "17 ديسمبر 2026 — 8:59 م",
+  "readAt": "2026-12-17T21:10:21",
+  "readAtLabel": "17 ديسمبر 2026 — 9:10 م",
   "depts": [
     {
       "id": "d-admin",
@@ -58,17 +58,6 @@
       "status": "واقف"
     },
     {
-      "id": "team-32cfa3069497",
-      "name": "منتج الريلز",
-      "title": "ريلز زيج زاج",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "shorts",
       "name": "منتج الشورتس",
       "title": "شورتس وثيقة صفر",
@@ -80,6 +69,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "team-32cfa3069497",
+      "name": "منتج الريلز",
+      "title": "ريلز زيج زاج",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
       "id": "hegra",
       "name": "منتج حلقة الحِجر",
       "title": "إنتاج الحلقات",
@@ -87,8 +87,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "editor-gate",
