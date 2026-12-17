@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T00:05:25",
-  "readAtLabel": "18 ديسمبر 2026 — 12:05 ص",
+  "readAt": "2026-12-18T00:10:55",
+  "readAtLabel": "18 ديسمبر 2026 — 12:10 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -35,6 +35,17 @@
     }
   ],
   "people": [
+    {
+      "id": "watch",
+      "name": "وكيل المتابعة",
+      "title": "يوتيوب وفيسبوك",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
     {
       "id": "team-19ac746f8d54",
       "name": "الوادي الجديد — متابعة التقرير النهائي",
@@ -221,17 +232,6 @@
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "watch",
-      "name": "وكيل المتابعة",
-      "title": "يوتيوب وفيسبوك",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
     }
   ]
 }
