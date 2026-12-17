@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T02:43:33",
-  "readAtLabel": "17 ديسمبر 2026 — 2:43 ص",
+  "readAt": "2026-12-17T02:54:30",
+  "readAtLabel": "17 ديسمبر 2026 — 2:54 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-19ac746f8d54",
@@ -120,8 +120,8 @@
       "room": "hr",
       "senior": false,
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "team-3ae95aae6749",
@@ -207,7 +207,7 @@
       "deptId": "d-prod",
       "room": "creative",
       "senior": false,
-      "task": "تلات شورتس: تيتي نفر، ساحورع، أقدم بخور",
+      "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
