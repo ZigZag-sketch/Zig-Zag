@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T07:12:13",
-  "readAtLabel": "17 ديسمبر 2026 — 7:12 ص",
+  "readAt": "2026-12-17T07:17:44",
+  "readAtLabel": "17 ديسمبر 2026 — 7:17 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "watch",
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-19ac746f8d54",
@@ -120,8 +120,8 @@
       "room": "hr",
       "senior": false,
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "maarib-short",
