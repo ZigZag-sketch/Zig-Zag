@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T10:29:23",
-  "readAtLabel": "17 ديسمبر 2026 — 10:29 ص",
+  "readAt": "2026-12-17T10:34:48",
+  "readAtLabel": "17 ديسمبر 2026 — 10:34 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-32cfa3069497",
@@ -87,8 +87,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "zigacct",
@@ -146,6 +146,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "sudan",
+      "name": "منتج أهرامات السودان",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "team-19ac746f8d54",
       "name": "الوادي الجديد — متابعة التقرير النهائي",
       "title": "وكيل",
@@ -166,17 +177,6 @@
       "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "sudan",
-      "name": "منتج أهرامات السودان",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "live",
-      "status": "شغال دلوقتي"
     },
     {
       "id": "maarib-short",
