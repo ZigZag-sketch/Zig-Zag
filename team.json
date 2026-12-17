@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T12:24:31",
-  "readAtLabel": "17 ديسمبر 2026 — 12:24 م",
+  "readAt": "2026-12-17T12:29:56",
+  "readAtLabel": "17 ديسمبر 2026 — 12:29 م",
   "depts": [
     {
       "id": "d-admin",
@@ -54,17 +54,6 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -78,6 +67,17 @@
       "task": "إدارة الفريق والقرارات",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "hegra",
@@ -131,8 +131,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-19ac746f8d54",
