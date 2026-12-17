@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T10:07:32",
-  "readAtLabel": "17 ديسمبر 2026 — 10:07 ص",
+  "readAt": "2026-12-17T10:13:01",
+  "readAtLabel": "17 ديسمبر 2026 — 10:13 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-32cfa3069497",
@@ -98,8 +98,8 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "team-7c53c0cd55f4",
@@ -155,6 +155,17 @@
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "pets",
+      "name": "منتج ريلز الحيوانات",
+      "title": "ريلز الحيوانات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "maarib-short",
@@ -221,17 +232,6 @@
       "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
       "tone": "idle",
       "status": "مستني قرار"
-    },
-    {
-      "id": "pets",
-      "name": "منتج ريلز الحيوانات",
-      "title": "ريلز الحيوانات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     }
   ]
 }
