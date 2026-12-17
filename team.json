@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T21:21:04",
-  "readAtLabel": "17 ديسمبر 2026 — 9:21 م",
+  "readAt": "2026-12-17T21:26:33",
+  "readAtLabel": "17 ديسمبر 2026 — 9:26 م",
   "depts": [
     {
       "id": "d-admin",
@@ -58,17 +58,6 @@
       "status": "واقف"
     },
     {
-      "id": "shorts",
-      "name": "منتج الشورتس",
-      "title": "شورتس وثيقة صفر",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "team-32cfa3069497",
       "name": "منتج الريلز",
       "title": "ريلز زيج زاج",
@@ -76,6 +65,17 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "shorts",
+      "name": "منتج الشورتس",
+      "title": "شورتس وثيقة صفر",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -153,8 +153,8 @@
       "room": "creative",
       "senior": false,
       "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "scout",
