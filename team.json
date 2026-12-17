@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T02:21:39",
-  "readAtLabel": "17 ديسمبر 2026 — 2:21 ص",
+  "readAt": "2026-12-17T02:27:08",
+  "readAtLabel": "17 ديسمبر 2026 — 2:27 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-7c53c0cd55f4",
