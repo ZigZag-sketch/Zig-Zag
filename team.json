@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T08:17:52",
-  "readAtLabel": "17 ديسمبر 2026 — 8:17 ص",
+  "readAt": "2026-12-17T08:28:54",
+  "readAtLabel": "17 ديسمبر 2026 — 8:28 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "watch",
@@ -54,8 +54,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "gm",
@@ -65,8 +65,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "hegra",
@@ -76,8 +76,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-7c53c0cd55f4",
@@ -109,8 +109,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "editor-gate",
@@ -122,6 +122,17 @@
       "task": "وكيل",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "scout",
+      "name": "السكاوت",
+      "title": "رصد التريند اليومي",
+      "deptId": "d-pub",
+      "room": "social",
+      "senior": false,
+      "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-19ac746f8d54",
@@ -155,17 +166,6 @@
       "task": "المقر ثلاثي الأبعاد",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "scout",
-      "name": "السكاوت",
-      "title": "رصد التريند اليومي",
-      "deptId": "d-pub",
-      "room": "social",
-      "senior": false,
-      "task": "تريند يومي لـ زيج زاج: اللي فرقع نعمله نسختنا نفس اليوم",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "analyst",
