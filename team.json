@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T09:40:05",
-  "readAtLabel": "17 ديسمبر 2026 — 9:40 ص",
+  "readAt": "2026-12-17T09:45:35",
+  "readAtLabel": "17 ديسمبر 2026 — 9:45 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "team-32cfa3069497",
@@ -65,8 +65,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة الشورتس: تيتي نفر وساحورع وأقدم بخور (١٥/١٦/١٧ ديسمبر ١ الضهر)",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "hegra",
@@ -131,8 +131,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "scout",
