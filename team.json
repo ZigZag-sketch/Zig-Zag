@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-17T02:54:30",
-  "readAtLabel": "17 ديسمبر 2026 — 2:54 ص",
+  "readAt": "2026-12-17T03:00:09",
+  "readAtLabel": "17 ديسمبر 2026 — 3:00 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -47,17 +47,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "hegra",
-      "name": "منتج حلقة الحِجر",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
       "id": "watch",
       "name": "وكيل المتابعة",
       "title": "يوتيوب وفيسبوك",
@@ -65,6 +54,17 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "hegra",
+      "name": "منتج حلقة الحِجر",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "team-19ac746f8d54",
