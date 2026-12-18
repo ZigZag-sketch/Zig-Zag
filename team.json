@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T02:49:57",
-  "readAtLabel": "18 ديسمبر 2026 — 2:49 ص",
+  "readAt": "2026-12-18T02:55:39",
+  "readAtLabel": "18 ديسمبر 2026 — 2:55 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "gm",
@@ -65,6 +65,17 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "team-da2d7b57e8b0",
+      "name": "تحليل الخوارزمية وخطة القناتين",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "تحليل خوارزمية يوتيوب + خطة عمل للقناتين",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
@@ -76,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-32cfa3069497",
