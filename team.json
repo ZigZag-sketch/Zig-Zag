@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T04:29:39",
-  "readAtLabel": "18 ديسمبر 2026 — 4:29 ص",
+  "readAt": "2026-12-18T04:35:30",
+  "readAtLabel": "18 ديسمبر 2026 — 4:35 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -47,6 +47,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "watch",
       "name": "وكيل المتابعة",
       "title": "يوتيوب وفيسبوك",
@@ -87,17 +98,6 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
