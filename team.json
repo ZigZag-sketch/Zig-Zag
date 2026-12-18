@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T03:29:11",
-  "readAtLabel": "18 ديسمبر 2026 — 3:29 ص",
+  "readAt": "2026-12-18T03:34:43",
+  "readAtLabel": "18 ديسمبر 2026 — 3:34 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -80,17 +80,6 @@
       "status": "واقف"
     },
     {
-      "id": "editor-gate",
-      "name": "المدير التحريري — بوابة الجودة",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "team-32cfa3069497",
       "name": "منتج الريلز",
       "title": "ريلز زيج زاج",
@@ -98,6 +87,17 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "editor-gate",
+      "name": "المدير التحريري — بوابة الجودة",
+      "title": "وكيل",
+      "deptId": "d-dev",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
       "tone": "live",
       "status": "شغال دلوقتي"
     },
