@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T04:35:30",
-  "readAtLabel": "18 ديسمبر 2026 — 4:35 ص",
+  "readAt": "2026-12-18T04:40:26",
+  "readAtLabel": "18 ديسمبر 2026 — 4:40 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "hr",
       "senior": false,
       "task": "تحليل خوارزمية يوتيوب + خطة عمل للقناتين",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "gm",
@@ -87,8 +87,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-32cfa3069497",
@@ -98,8 +98,8 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-19ac746f8d54",
