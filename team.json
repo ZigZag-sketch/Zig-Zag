@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T04:51:17",
-  "readAtLabel": "18 ديسمبر 2026 — 4:51 ص",
+  "readAt": "2026-12-18T04:56:45",
+  "readAtLabel": "18 ديسمبر 2026 — 4:56 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "team-da2d7b57e8b0",
@@ -76,8 +76,8 @@
       "room": "hr",
       "senior": false,
       "task": "تحليل خوارزمية يوتيوب + خطة عمل للقناتين",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "gm",
@@ -102,28 +102,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "team-90732e078a48",
-      "name": "مسؤول اللغة والنطق — وثيقة صفر",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
-      "id": "team-03e2e372963c",
-      "name": "مسؤول التغليف — يوتيوب",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
-    },
-    {
       "id": "team-dc58702533a4",
       "name": "العقل الاستراتيجي — أعلى أثر",
       "title": "وكيل",
@@ -133,6 +111,28 @@
       "task": "وكيل",
       "tone": "live",
       "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-90732e078a48",
+      "name": "مسؤول اللغة والنطق — وثيقة صفر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "recent",
+      "status": "خلّص"
+    },
+    {
+      "id": "team-03e2e372963c",
+      "name": "مسؤول التغليف — يوتيوب",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "team-19ac746f8d54",
