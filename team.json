@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T06:32:33",
-  "readAtLabel": "18 ديسمبر 2026 — 6:32 ص",
+  "readAt": "2026-12-18T06:39:06",
+  "readAtLabel": "18 ديسمبر 2026 — 6:39 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -38,8 +38,8 @@
       "senior": true,
       "task": "تجميع قرارات الفريق ومتابعة خطة النمو",
       "resp": "يدير الفريق ويوزّع القرارات ويعتمد اللي بيتنشر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "strategist",
@@ -48,7 +48,7 @@
       "deptId": "d-admin",
       "room": "gm",
       "senior": true,
-      "task": "Channel growth plan for وثيقة صفر",
+      "task": "خطة نمو قناة وثيقة صفر",
       "resp": "يرتّب أولويات الشغل على الأثر مش على السرعة",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
@@ -84,7 +84,7 @@
       "deptId": "d-prod",
       "room": "creative",
       "senior": false,
-      "task": "Channel growth plan for وثيقة صفر",
+      "task": "خطة نمو قناة وثيقة صفر",
       "resp": "يراجع النص والرسالة قبل ما يتحوّل لڤيديو أو بوست",
       "tone": "idle",
       "status": "مستني قرار"
@@ -108,7 +108,7 @@
       "deptId": "d-prod",
       "room": "creative",
       "senior": false,
-      "task": "Channel growth plan for وثيقة صفر",
+      "task": "خطة نمو قناة وثيقة صفر",
       "resp": "ينتج حلقة الحِجر من السكريبت لحد الماستر",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
@@ -134,8 +134,8 @@
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
       "resp": "ينتج ريلز زيج زاج اليومية من الفكرة للتصدير",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "pets",
@@ -144,7 +144,7 @@
       "deptId": "d-pub",
       "room": "social",
       "senior": false,
-      "task": "Animated motion-graphics pet reels for the Egyptians Kennels account",
+      "task": "دفعة ريلز الحيوانات",
       "resp": "ينتج ريلز الحيوانات لصفحات الكلاب",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
@@ -182,8 +182,8 @@
       "senior": false,
       "task": "مراجعة النطق واللغة",
       "resp": "يظبط النطق والإملاء واللهجة قبل النشر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "zigzag_acct",
@@ -192,7 +192,7 @@
       "deptId": "d-pub",
       "room": "social",
       "senior": false,
-      "task": "Instagram + Meta business account for Zig Zag",
+      "task": "حساب إنستجرام وبيزنس ميتا لزيج زاج",
       "resp": "يدير حساب زيج زاج والنشر عليه",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
@@ -216,7 +216,7 @@
       "deptId": "d-pub",
       "room": "social",
       "senior": false,
-      "task": "Facebook Page report, and documentary videos posted as Reels on «حاجات من زمن فات»",
+      "task": "ريلز صفحة فيسبوك اليومية",
       "resp": "يجهّز وينشر ريلز صفحة «حاجات من زمن فات»",
       "tone": "idle",
       "status": "مستني قرار"
@@ -300,7 +300,7 @@
       "deptId": "d-dev",
       "room": "hr",
       "senior": false,
-      "task": "Activity Command Center dashboard live, with continuous logging",
+      "task": "تشغيل لوحة متابعة النشاط وتسجيله باستمرار",
       "resp": "يسجّل نشاط الفريق اليومي في لوحة المتابعة",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
