@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T05:13:28",
-  "readAtLabel": "18 ديسمبر 2026 — 5:13 ص",
+  "readAt": "2026-12-18T05:18:44",
+  "readAtLabel": "18 ديسمبر 2026 — 5:18 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "Channel growth plan for وثيقة صفر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "editor-gate",
@@ -87,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "Channel growth plan for وثيقة صفر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "gm",
@@ -144,6 +144,17 @@
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "sudan",
+      "name": "منتج أهرامات السودان",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "three_d",
@@ -208,17 +219,6 @@
       "room": "social",
       "senior": false,
       "task": "Instagram + Meta business account for Zig Zag",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
-    },
-    {
-      "id": "sudan",
-      "name": "منتج أهرامات السودان",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
