@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T06:13:31",
-  "readAtLabel": "18 ديسمبر 2026 — 6:13 ص",
+  "readAt": "2026-12-18T06:18:57",
+  "readAtLabel": "18 ديسمبر 2026 — 6:18 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -76,8 +76,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-da2d7b57e8b0",
@@ -131,8 +131,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-03e2e372963c",
@@ -166,6 +166,17 @@
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
       "tone": "off",
       "status": "واقف"
+    },
+    {
+      "id": "team-ad2dc64959c1",
+      "name": "مدير الجودة — الفحص النهائي",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "three_d",
