@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-19T00:15:33",
-  "readAtLabel": "19 ديسمبر 2026 — 12:15 ص",
+  "readAt": "2026-12-19T00:21:11",
+  "readAtLabel": "19 ديسمبر 2026 — 12:21 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -110,8 +110,8 @@
       "senior": false,
       "task": "خطة نمو قناة وثيقة صفر",
       "resp": "ينتج حلقة الحِجر من السكريبت لحد الماستر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "متاح"
     },
     {
       "id": "shorts",
