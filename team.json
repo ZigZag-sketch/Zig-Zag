@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T05:40:33",
-  "readAtLabel": "18 ديسمبر 2026 — 5:40 ص",
+  "readAt": "2026-12-18T05:46:07",
+  "readAtLabel": "18 ديسمبر 2026 — 5:46 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -54,8 +54,8 @@
       "room": "hr",
       "senior": false,
       "task": "Channel growth plan for وثيقة صفر",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "watch",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-da2d7b57e8b0",
@@ -91,6 +91,17 @@
       "status": "عنده شغل مفتوح"
     },
     {
+      "id": "sudan",
+      "name": "منتج أهرامات السودان",
+      "title": "إنتاج الحلقات",
+      "deptId": "d-prod",
+      "room": "creative",
+      "senior": false,
+      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
       "id": "gm",
       "name": "المدير العام",
       "title": "إدارة الفريق والقرارات",
@@ -109,17 +120,6 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "recent",
-      "status": "خلّص"
-    },
-    {
-      "id": "sudan",
-      "name": "منتج أهرامات السودان",
-      "title": "إنتاج الحلقات",
-      "deptId": "d-prod",
-      "room": "creative",
-      "senior": false,
-      "task": "أهرامات السودان: إنتاج للجمعة ٢٥ ديسمبر (النشر بموافقته)",
       "tone": "idle",
       "status": "عنده شغل مفتوح"
     },
