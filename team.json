@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T16:16:11",
-  "readAtLabel": "18 ديسمبر 2026 — 4:16 م",
+  "readAt": "2026-12-18T16:32:45",
+  "readAtLabel": "18 ديسمبر 2026 — 4:32 م",
   "depts": [
     {
       "id": "d-admin",
@@ -86,8 +86,8 @@
       "senior": false,
       "task": "خطة نمو قناة وثيقة صفر",
       "resp": "يراجع النص والرسالة قبل ما يتحوّل لڤيديو أو بوست",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "متاح"
     },
     {
       "id": "film",
@@ -182,8 +182,8 @@
       "senior": false,
       "task": "مراجعة النطق واللغة",
       "resp": "يظبط النطق والإملاء واللهجة قبل النشر",
-      "tone": "off",
-      "status": "متاح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "zigzag_acct",
