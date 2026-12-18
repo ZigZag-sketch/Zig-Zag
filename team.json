@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T02:55:39",
-  "readAtLabel": "18 ديسمبر 2026 — 2:55 ص",
+  "readAt": "2026-12-18T03:01:32",
+  "readAtLabel": "18 ديسمبر 2026 — 3:01 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -47,17 +47,6 @@
       "status": "عنده شغل مفتوح"
     },
     {
-      "id": "gm",
-      "name": "المدير العام",
-      "title": "إدارة الفريق والقرارات",
-      "deptId": "d-admin",
-      "room": "gm",
-      "senior": true,
-      "task": "إدارة الفريق والقرارات",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
       "id": "hegra",
       "name": "منتج حلقة الحِجر",
       "title": "إنتاج الحلقات",
@@ -65,8 +54,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-da2d7b57e8b0",
@@ -80,6 +69,17 @@
       "status": "شغال دلوقتي"
     },
     {
+      "id": "gm",
+      "name": "المدير العام",
+      "title": "إدارة الفريق والقرارات",
+      "deptId": "d-admin",
+      "room": "gm",
+      "senior": true,
+      "task": "إدارة الفريق والقرارات",
+      "tone": "off",
+      "status": "واقف"
+    },
+    {
       "id": "editor-gate",
       "name": "المدير التحريري — بوابة الجودة",
       "title": "وكيل",
@@ -87,8 +87,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "team-32cfa3069497",
