@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T04:40:26",
-  "readAtLabel": "18 ديسمبر 2026 — 4:40 ص",
+  "readAt": "2026-12-18T04:45:56",
+  "readAtLabel": "18 ديسمبر 2026 — 4:45 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -54,8 +54,8 @@
       "room": "hr",
       "senior": false,
       "task": "وكيل",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "خلّص"
     },
     {
       "id": "watch",
@@ -65,8 +65,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-da2d7b57e8b0",
@@ -76,8 +76,8 @@
       "room": "hr",
       "senior": false,
       "task": "تحليل خوارزمية يوتيوب + خطة عمل للقناتين",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "gm",
@@ -87,8 +87,8 @@
       "room": "gm",
       "senior": true,
       "task": "إدارة الفريق والقرارات",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "off",
+      "status": "واقف"
     },
     {
       "id": "team-32cfa3069497",
@@ -98,8 +98,30 @@
       "room": "creative",
       "senior": false,
       "task": "دفعة ريلز زيج زاج اليومية ٧م — عرض وموافقته",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
+    },
+    {
+      "id": "team-90732e078a48",
+      "name": "مسؤول اللغة والنطق — وثيقة صفر",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
+    },
+    {
+      "id": "team-03e2e372963c",
+      "name": "مسؤول التغليف — يوتيوب",
+      "title": "وكيل",
+      "deptId": "d-team",
+      "room": "hr",
+      "senior": false,
+      "task": "وكيل",
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-19ac746f8d54",
@@ -111,28 +133,6 @@
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
       "tone": "off",
       "status": "واقف"
-    },
-    {
-      "id": "team-7c53c0cd55f4",
-      "name": "شيت حسابات — من غير باسوردات",
-      "title": "وكيل",
-      "deptId": "d-team",
-      "room": "hr",
-      "senior": false,
-      "task": "وكيل",
-      "tone": "off",
-      "status": "واقف"
-    },
-    {
-      "id": "maarib-short",
-      "name": "شورت سد مأرب — واحد",
-      "title": "وكيل",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "شورت واحد لسد مأرب بمعيار أوبار الجديد",
-      "tone": "idle",
-      "status": "مستني قرار"
     },
     {
       "id": "three_d",
@@ -177,17 +177,6 @@
       "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
       "tone": "idle",
       "status": "مستني قرار"
-    },
-    {
-      "id": "niche",
-      "name": "وكيل النيتش",
-      "title": "اختيار النيتش",
-      "deptId": "d-dev",
-      "room": "hr",
-      "senior": false,
-      "task": "ريبورت النيتش: هنشتغل على إيه الفترة الجاية",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
     },
     {
       "id": "shorts",
