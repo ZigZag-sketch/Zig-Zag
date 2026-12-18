@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-18T03:07:20",
-  "readAtLabel": "18 ديسمبر 2026 — 3:07 ص",
+  "readAt": "2026-12-18T03:13:23",
+  "readAtLabel": "18 ديسمبر 2026 — 3:13 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -43,8 +43,8 @@
       "room": "creative",
       "senior": false,
       "task": "حلقة المومياء الصارخة للجمعة ١٨ ديسمبر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "idle",
+      "status": "مستني قرار"
     },
     {
       "id": "watch",
@@ -54,8 +54,8 @@
       "room": "social",
       "senior": false,
       "task": "متابعة كل الحسابات: يوتيوب (زيج زاج + وثيقة صفر) وتيك توك وفيسبوك",
-      "tone": "idle",
-      "status": "عنده شغل مفتوح"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-da2d7b57e8b0",
@@ -65,8 +65,8 @@
       "room": "hr",
       "senior": false,
       "task": "تحليل خوارزمية يوتيوب + خطة عمل للقناتين",
-      "tone": "recent",
-      "status": "خلّص"
+      "tone": "idle",
+      "status": "عنده شغل مفتوح"
     },
     {
       "id": "gm",
@@ -109,8 +109,8 @@
       "room": "hr",
       "senior": false,
       "task": "نتيجة اللجنة العلمية لشقوق الوادي الجديد توصله",
-      "tone": "off",
-      "status": "واقف"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "team-7c53c0cd55f4",
