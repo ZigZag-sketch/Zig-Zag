@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-20T01:35:09",
-  "readAtLabel": "20 ديسمبر 2026 — 1:35 ص",
+  "readAt": "2026-12-20T01:40:33",
+  "readAtLabel": "20 ديسمبر 2026 — 1:40 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -86,8 +86,8 @@
       "senior": false,
       "task": "خطة نمو قناة وثيقة صفر",
       "resp": "يراجع النص والرسالة قبل ما يتحوّل لڤيديو أو بوست",
-      "tone": "recent",
-      "status": "متاح"
+      "tone": "idle",
+      "status": "على الشغل"
     },
     {
       "id": "film",
