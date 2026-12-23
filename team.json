@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-23T10:42:43",
-  "readAtLabel": "23 ديسمبر 2026 — 10:42 ص",
+  "readAt": "2026-12-23T10:48:55",
+  "readAtLabel": "23 ديسمبر 2026 — 10:48 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -146,8 +146,8 @@
       "senior": false,
       "task": "دفعة ريلز الحيوانات",
       "resp": "ينتج ريلز الحيوانات لصفحات الكلاب",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "متاح"
     },
     {
       "id": "writer",
