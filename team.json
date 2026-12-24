@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-24T09:27:13",
-  "readAtLabel": "24 ديسمبر 2026 — 9:27 ص",
+  "readAt": "2026-12-24T09:32:46",
+  "readAtLabel": "24 ديسمبر 2026 — 9:32 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -194,8 +194,8 @@
       "senior": false,
       "task": "حساب إنستجرام وبيزنس ميتا لزيج زاج",
       "resp": "يدير حساب زيج زاج والنشر عليه",
-      "tone": "recent",
-      "status": "متاح"
+      "tone": "idle",
+      "status": "على الشغل"
     },
     {
       "id": "watch",
