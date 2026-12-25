@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2026-12-25T13:17:54",
-  "readAtLabel": "25 ديسمبر 2026 — 1:17 م",
+  "readAt": "2026-12-25T13:23:24",
+  "readAtLabel": "25 ديسمبر 2026 — 1:23 م",
   "depts": [
     {
       "id": "d-admin",
@@ -182,7 +182,7 @@
       "senior": false,
       "task": "مراجعة النطق واللغة",
       "resp": "يظبط النطق والإملاء واللهجة قبل النشر",
-      "tone": "recent",
+      "tone": "off",
       "status": "متاح"
     },
     {
