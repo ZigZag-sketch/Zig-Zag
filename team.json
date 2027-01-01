@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2027-01-01T10:39:56",
-  "readAtLabel": "1 يناير 2027 — 10:39 ص",
+  "readAt": "2027-01-01T10:45:34",
+  "readAtLabel": "1 يناير 2027 — 10:45 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -86,8 +86,8 @@
       "senior": false,
       "task": "خطة نمو قناة وثيقة صفر",
       "resp": "يراجع النص والرسالة قبل ما يتحوّل لڤيديو أو بوست",
-      "tone": "idle",
-      "status": "على الشغل"
+      "tone": "live",
+      "status": "شغال دلوقتي"
     },
     {
       "id": "film",
@@ -146,8 +146,8 @@
       "senior": false,
       "task": "دفعة ريلز الحيوانات",
       "resp": "ينتج ريلز الحيوانات لصفحات الكلاب",
-      "tone": "recent",
-      "status": "متاح"
+      "tone": "idle",
+      "status": "على الشغل"
     },
     {
       "id": "writer",
