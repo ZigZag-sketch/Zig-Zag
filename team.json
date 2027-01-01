@@ -1,7 +1,7 @@
 {
   "company": "Z Media",
-  "readAt": "2027-01-01T10:17:59",
-  "readAtLabel": "1 يناير 2027 — 10:17 ص",
+  "readAt": "2027-01-01T10:23:29",
+  "readAtLabel": "1 يناير 2027 — 10:23 ص",
   "depts": [
     {
       "id": "d-admin",
@@ -182,8 +182,8 @@
       "senior": false,
       "task": "مراجعة النطق واللغة",
       "resp": "يظبط النطق والإملاء واللهجة قبل النشر",
-      "tone": "live",
-      "status": "شغال دلوقتي"
+      "tone": "recent",
+      "status": "متاح"
     },
     {
       "id": "zigzag_acct",
